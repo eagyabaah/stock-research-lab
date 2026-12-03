@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T12:14:31.674525-05:00",
-  "market_date": "2026-12-02",
+  "generated_at": "2026-12-03T16:20:01.440451-05:00",
+  "market_date": "2026-12-03",
   "market_was_closed": false,
   "watchlist": [
     "MSFT",
@@ -13,21 +13,21 @@
     "RDW"
   ],
   "summary": {
-    "qualified_long": 1,
+    "qualified_long": 0,
     "qualified_short": 0,
-    "watch": 7,
-    "no_trade": 7,
+    "watch": 8,
+    "no_trade": 8,
     "rejected": 0
   },
-  "action": "REVIEW LONG SETUPS",
+  "action": "NO TRADE",
   "reports": [
     {
       "ticker": "EOG",
-      "as_of": "2026-12-02T00:00:00-05:00",
-      "status": "QUALIFIED LONG",
-      "score": 100.0,
+      "as_of": "2026-12-03T00:00:00-05:00",
+      "status": "WATCH",
+      "score": 87.8,
       "strategy": "Trend pullback",
-      "price": 155.18,
+      "price": 149.75,
       "gates": [
         {
           "name": "Portfolio risk",
@@ -46,26 +46,26 @@
           "score": 0,
           "max_score": 0,
           "evidence": [
-            "Benchmark close 738.87; SMA50 755.25; SMA200 731.88.",
-            "Twenty-session change in SMA50: -11.15.",
+            "Benchmark close 739.27; SMA50 754.68; SMA200 732.18.",
+            "Twenty-session change in SMA50: -11.77.",
             "Benchmark remains above SMA200, but intermediate confirmation is mixed."
           ]
         },
         {
           "name": "Technical (long)",
-          "status": "PASS",
-          "score": 30.0,
+          "status": "FAIL",
+          "score": 17.8,
           "max_score": 30,
           "evidence": [
-            "Close 155.18; SMA20 150.66; SMA50 150.82; SMA200 139.92.",
-            "RSI14 56.4; ATR14 4.12 (2.7%); volume ratio 0.18x.",
-            "63-day relative strength vs SPY: +8.1%.",
+            "Close 149.75; SMA20 150.71; SMA50 150.97; SMA200 140.06.",
+            "RSI14 47.0; ATR14 4.09 (2.7%); volume ratio 0.71x.",
+            "63-day relative strength vs SPY: +7.4%.",
             "Selected strategy: Trend pullback.",
-            "Passed: Price > SMA50 > SMA200.",
+            "Failed: Price > SMA50 > SMA200.",
             "Passed: SMA50 is rising.",
             "Passed: Price is near SMA20.",
             "Passed: RSI is in the controlled pullback zone.",
-            "Passed: Latest close improved.",
+            "Failed: Latest close improved.",
             "Passed: 63-day relative strength beats SPY."
           ]
         },
@@ -88,9 +88,8 @@
           "score": 15.0,
           "max_score": 15,
           "evidence": [
-            "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-23 (59 business day(s)).",
-            "Positive headline: Earnings Upgrades Could Be A Big Deal For EOG Stock"
+            "Reviewed 8 headline(s) published in the last seven days.",
+            "Next reported earnings date: 2027-02-23 (58 business day(s))."
           ]
         },
         {
@@ -99,8 +98,8 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 10.0x.",
-            "Forward P/E: 9.1x.",
+            "Trailing P/E: 9.7x.",
+            "Forward P/E: 8.8x.",
             "PEG ratio: 0.40."
           ]
         },
@@ -110,7 +109,7 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "20-day average dollar volume: $594,602,274."
+            "20-day average dollar volume: $594,944,754."
           ]
         },
         {
@@ -119,25 +118,25 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "LONG entry 156.64; stop 148.77; risk/share 7.87.",
-            "Size 0.635 share(s); notional $99.46; planned risk $5.00.",
-            "Target 1 172.38; Target 2 180.25; Target 3 188.12; reward/risk 2.0:1."
+            "LONG entry 153.42; stop 148.92; risk/share 4.50.",
+            "Size 1.110 share(s); notional $170.30; planned risk $5.00.",
+            "Target 1 162.43; Target 2 166.94; Target 3 171.44; reward/risk 2.0:1."
           ]
         },
         {
           "name": "Technical (short)",
           "status": "FAIL",
-          "score": 5.0,
+          "score": 17.0,
           "max_score": 30,
           "evidence": [
-            "Close 155.18; SMA20 150.66; SMA50 150.82; SMA200 139.92.",
-            "RSI14 56.4; ATR14 4.12 (2.7%); volume ratio 0.18x.",
-            "63-day relative strength vs SPY: +8.1%.",
+            "Close 149.75; SMA20 150.71; SMA50 150.97; SMA200 140.06.",
+            "RSI14 47.0; ATR14 4.09 (2.7%); volume ratio 0.71x.",
+            "63-day relative strength vs SPY: +7.4%.",
             "Selected strategy: Failed reclaim.",
             "Failed: Price is below SMA200.",
-            "Failed: Price lost SMA20 and SMA50.",
+            "Passed: Price lost SMA20 and SMA50.",
             "Passed: A recent rally created a failed reclaim.",
-            "Failed: RSI confirms weakness.",
+            "Passed: RSI confirms weakness.",
             "Failed: Relative strength is negative.",
             "Failed: Volume confirms the failed reclaim."
           ]
@@ -157,13 +156,12 @@
         },
         {
           "name": "News/catalyst (short)",
-          "status": "CAUTION",
-          "score": 12.0,
+          "status": "PASS",
+          "score": 15.0,
           "max_score": 15,
           "evidence": [
-            "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-23 (59 business day(s)).",
-            "Positive headline against short thesis: Earnings Upgrades Could Be A Big Deal For EOG Stock"
+            "Reviewed 8 headline(s) published in the last seven days.",
+            "Next reported earnings date: 2027-02-23 (58 business day(s))."
           ]
         },
         {
@@ -172,8 +170,8 @@
           "score": 2,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 10.0x.",
-            "Forward P/E: 9.1x.",
+            "Trailing P/E: 9.7x.",
+            "Forward P/E: 8.8x.",
             "PEG ratio: 0.40."
           ]
         },
@@ -183,7 +181,7 @@
           "score": 5.0,
           "max_score": 5,
           "evidence": [
-            "20-day average dollar volume: $594,602,274."
+            "20-day average dollar volume: $594,944,754."
           ]
         },
         {
@@ -201,30 +199,19 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "SHORT entry 153.64; stop 159.52; risk/share 5.87.",
-            "Size 0.851 share(s); notional $130.75; planned risk $5.00.",
-            "Target 1 141.90; Target 2 136.02; Target 3 130.15; reward/risk 2.0:1."
+            "SHORT entry 149.50; stop 153.77; risk/share 4.28.",
+            "Size 1.168 share(s); notional $174.61; planned risk $5.00.",
+            "Target 1 140.94; Target 2 136.66; Target 3 132.39; reward/risk 2.0:1."
           ]
         }
       ],
-      "trade_plan": {
-        "direction": "LONG",
-        "entry_trigger": 156.64,
-        "stop": 148.77,
-        "target_1": 172.38,
-        "target_2": 180.25,
-        "target_3": 188.12,
-        "risk_per_share": 7.87,
-        "reward_risk_1": 2.0,
-        "shares": 0.635,
-        "notional": 99.46,
-        "planned_risk": 5.0
-      },
+      "trade_plan": null,
       "thesis": [
-        "The long thesis is led by the trend pullback setup and a long score that cleared the model threshold."
+        "Neither direction cleared enough independent confirmation to justify a new position."
       ],
       "bear_case": [
-        "The competing short score is 37.0/100; a failed continuation or new negative catalyst can flip the setup.",
+        "The model prefers patience when the directional scores are too close, a hard gate fails, or risk/reward cannot be established cleanly.",
+        "Long blockers: Technical (long).",
         "Short blockers: Technical (short), Fundamentals (short), Valuation (short)."
       ],
       "invalidation": [
@@ -233,32 +220,32 @@
         "Do not average down after the invalidation level is breached."
       ],
       "facts": {
-        "close": 155.17999267578125,
-        "atr14": 4.117111122835168,
-        "rsi14": 56.4079112374883,
-        "sma20": 150.65899963378905,
-        "sma50": 150.8236441040039,
-        "sma200": 139.91900329589845,
+        "close": 149.75,
+        "atr14": 4.090072941894579,
+        "rsi14": 47.0463267703659,
+        "sma20": 150.70550003051758,
+        "sma50": 150.96560333251952,
+        "sma200": 140.06080696105957,
         "prior_high20": 158.39999389648438,
         "prior_low20": 144.13999938964844,
         "low10": 144.8300018310547,
-        "volume_ratio": 0.17713274566996598,
-        "rs63": 0.08072623023260528,
-        "latest_high": 156.42999267578125,
-        "latest_low": 153.85000610351562,
-        "sma50_slope20": 2.294828186035147,
+        "volume_ratio": 0.7053853149048839,
+        "rs63": 0.07434006426768192,
+        "latest_high": 153.22000122070312,
+        "latest_low": 149.6999969482422,
+        "sma50_slope20": 2.4125613403320187,
         "company_name": "EOG Resources, Inc.",
         "sector": "Energy",
         "industry": "Oil & Gas E&P",
-        "market_cap": 80458375168,
+        "market_cap": 77643014144,
         "revenue_growth": 0.427,
         "earnings_growth": 0.974,
         "profit_margin": 0.28059,
         "free_cash_flow": 5560249856,
         "total_cash": 5746999808,
         "total_debt": 8262000128,
-        "trailing_pe": 10.018076,
-        "forward_pe": 9.122439,
+        "trailing_pe": 9.667527,
+        "forward_pe": 8.803231,
         "peg_ratio": 0.4,
         "earnings_date": "2027-02-23T00:00:00",
         "currency": "USD",
@@ -270,19 +257,26 @@
         "shares_short_prior_month": 17207044,
         "float_shares": 516275481,
         "shares_outstanding": 518484224,
-        "52_week_change": 0.36893547,
+        "52_week_change": 0.36786735,
         "beta": 0.269,
-        "average_volume": 3329767,
+        "average_volume": 3329775,
         "short_risk_flags": [
           "days-to-cover 5.2"
         ],
-        "long_hard_pass": true,
+        "long_hard_pass": false,
         "short_hard_pass": false,
-        "long_qualified": true,
+        "long_qualified": false,
         "short_qualified": false,
         "max_score": 100
       },
       "news": [
+        {
+          "title": "Will Sustained Oil Price Strength Boost EOG's Profitability?",
+          "publisher": "Zacks",
+          "published": "2026-12-03T14:36:00Z",
+          "link": "https://finance.yahoo.com/energy/articles/sustained-oil-price-strength-boost-143600119.html",
+          "summary": "EOG stands to benefit from WTI crude trading above $85 per barrel, with its vast multi-basin resource portfolio positioning it for strong cash flow generation."
+        },
         {
           "title": "Here is Why Growth Investors Should Buy EOG Resources (EOG) Now",
           "publisher": "Zacks",
@@ -345,13 +339,6 @@
           "published": "2026-11-25T00:15:49Z",
           "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-upgrades-could-big-deal-001549758.html",
           "summary": "EOG Resources has been added to the Zacks Rank #1 list after analysts raised current year earnings estimates and highlighted its earnings profile across value, momentum, and income lenses. The combination of higher earnings expectations and recognition of EOG Resources across multiple investing styles points back to its cost structure, drilling productivity, and capital return framework rather than just sentiment. Next, the focus shifts to how EOG Resources' higher earnings estimates might..."
-        },
-        {
-          "title": "What Would It Take For Lower Oil Prices To Break Occidental Stock?",
-          "publisher": "Trefis",
-          "published": "2026-11-24T21:18:56Z",
-          "link": "https://www.trefis.com/stock/oxy/articles/628316/what-would-it-take-for-lower-oil-prices-to-break-occidental-stock/2026-11-24",
-          "summary": "Today's big story: Nvidia Added $954 Billion In A Day. Is Jensen Huang Too Big To Fire."
         }
       ],
       "warnings": [
@@ -360,41 +347,41 @@
         "Headline classification is a triage tool; read the primary filing or article before committing capital."
       ],
       "directional_view": {
-        "bias": "STRONG LONG",
+        "bias": "NO TRADE",
         "evidence": [
-          "Long score: 100.0/100; short score: 37.0/100.",
-          "Price 155.18 versus SMA20 150.66, SMA50 150.82, SMA200 139.92.",
-          "RSI14 56.4; SMA50 slope +2.29; volume ratio 0.18x.",
-          "Short execution plan: entry 153.64, stop 159.52, targets 141.90/136.02/130.15.",
+          "Long score: 87.8/100; short score: 52.0/100.",
+          "Price 149.75 versus SMA20 150.71, SMA50 150.97, SMA200 140.06.",
+          "RSI14 47.0; SMA50 slope +2.41; volume ratio 0.71x.",
+          "Short execution plan: entry 149.50, stop 153.77, targets 140.94/136.66/132.39.",
           "Short-specific risks: days-to-cover 5.2"
         ],
-        "bullish_score": 100.0,
-        "bearish_score": 37.0,
+        "bullish_score": 87.8,
+        "bearish_score": 52.0,
         "bearish_strategy": "Failed reclaim",
-        "bearish_trigger": 153.64,
-        "bearish_invalidation": 159.52,
-        "bearish_target_1": 141.9,
-        "bearish_target_2": 136.02,
+        "bearish_trigger": 149.5,
+        "bearish_invalidation": 153.77,
+        "bearish_target_1": 140.94,
+        "bearish_target_2": 136.66,
         "short_execution_allowed": true,
         "short_risk_flags": [
           "days-to-cover 5.2"
         ]
       },
-      "long_score": 100.0,
-      "short_score": 37.0,
-      "recommendation": "STRONG LONG",
-      "confidence": "HIGH",
-      "selected_direction": "LONG",
+      "long_score": 87.8,
+      "short_score": 52.0,
+      "recommendation": "NO TRADE",
+      "confidence": "MEDIUM",
+      "selected_direction": "NONE",
       "long_strategy": "Trend pullback",
       "short_strategy": "Failed reclaim"
     },
     {
       "ticker": "AMZN",
-      "as_of": "2026-12-02T00:00:00-05:00",
+      "as_of": "2026-12-03T00:00:00-05:00",
       "status": "WATCH",
       "score": 84.7,
       "strategy": "Trend pullback",
-      "price": 262.04,
+      "price": 258.78,
       "gates": [
         {
           "name": "Portfolio risk",
@@ -413,8 +400,8 @@
           "score": 0,
           "max_score": 0,
           "evidence": [
-            "Benchmark close 738.87; SMA50 755.25; SMA200 731.88.",
-            "Twenty-session change in SMA50: -11.15.",
+            "Benchmark close 739.27; SMA50 754.68; SMA200 732.18.",
+            "Twenty-session change in SMA50: -11.77.",
             "Benchmark remains above SMA200, but intermediate confirmation is mixed."
           ]
         },
@@ -424,9 +411,9 @@
           "score": 26.7,
           "max_score": 30,
           "evidence": [
-            "Close 262.04; SMA20 260.03; SMA50 255.50; SMA200 246.95.",
-            "RSI14 53.4; ATR14 10.01 (3.8%); volume ratio 0.63x.",
-            "63-day relative strength vs SPY: +6.0%.",
+            "Close 258.78; SMA20 259.69; SMA50 255.70; SMA200 247.22.",
+            "RSI14 51.0; ATR14 9.85 (3.8%); volume ratio 0.72x.",
+            "63-day relative strength vs SPY: +4.1%.",
             "Selected strategy: Trend pullback.",
             "Passed: Price > SMA50 > SMA200.",
             "Passed: SMA50 is rising.",
@@ -456,7 +443,7 @@
           "max_score": 15,
           "evidence": [
             "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-04 (46 business day(s))."
+            "Next reported earnings date: 2027-02-04 (45 business day(s))."
           ]
         },
         {
@@ -465,9 +452,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 21.2x.",
-            "Forward P/E: 24.0x.",
-            "PEG ratio: 0.56."
+            "Trailing P/E: 20.9x.",
+            "Forward P/E: 23.7x.",
+            "PEG ratio: 0.57."
           ]
         },
         {
@@ -476,7 +463,7 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "20-day average dollar volume: $12,736,080,754."
+            "20-day average dollar volume: $12,282,994,161."
           ]
         },
         {
@@ -485,9 +472,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "LONG entry 267.50; stop 255.03; risk/share 12.47.",
-            "Size 0.400 share(s); notional $107.00; planned risk $4.99.",
-            "Target 1 292.44; Target 2 304.91; Target 3 317.38; reward/risk 2.0:1."
+            "LONG entry 261.45; stop 254.07; risk/share 7.39.",
+            "Size 0.676 share(s); notional $176.74; planned risk $4.99.",
+            "Target 1 276.22; Target 2 283.61; Target 3 291.00; reward/risk 2.0:1."
           ]
         },
         {
@@ -496,9 +483,9 @@
           "score": 5.0,
           "max_score": 30,
           "evidence": [
-            "Close 262.04; SMA20 260.03; SMA50 255.50; SMA200 246.95.",
-            "RSI14 53.4; ATR14 10.01 (3.8%); volume ratio 0.63x.",
-            "63-day relative strength vs SPY: +6.0%.",
+            "Close 258.78; SMA20 259.69; SMA50 255.70; SMA200 247.22.",
+            "RSI14 51.0; ATR14 9.85 (3.8%); volume ratio 0.72x.",
+            "63-day relative strength vs SPY: +4.1%.",
             "Selected strategy: Failed reclaim.",
             "Failed: Price is below SMA200.",
             "Failed: Price lost SMA20 and SMA50.",
@@ -528,7 +515,7 @@
           "max_score": 15,
           "evidence": [
             "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-04 (46 business day(s))."
+            "Next reported earnings date: 2027-02-04 (45 business day(s))."
           ]
         },
         {
@@ -537,9 +524,9 @@
           "score": 2,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 21.2x.",
-            "Forward P/E: 24.0x.",
-            "PEG ratio: 0.56."
+            "Trailing P/E: 20.9x.",
+            "Forward P/E: 23.7x.",
+            "PEG ratio: 0.57."
           ]
         },
         {
@@ -548,7 +535,7 @@
           "score": 5.0,
           "max_score": 5,
           "evidence": [
-            "20-day average dollar volume: $12,736,080,754."
+            "20-day average dollar volume: $12,282,994,161."
           ]
         },
         {
@@ -566,9 +553,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "SHORT entry 260.91; stop 274.51; risk/share 13.60.",
-            "Size 0.367 share(s); notional $95.75; planned risk $4.99.",
-            "Target 1 233.72; Target 2 220.12; Target 3 206.53; reward/risk 2.0:1."
+            "SHORT entry 254.68; stop 263.08; risk/share 8.40.",
+            "Size 0.595 share(s); notional $151.54; planned risk $5.00.",
+            "Target 1 237.89; Target 2 229.49; Target 3 221.09; reward/risk 2.0:1."
           ]
         }
       ],
@@ -586,33 +573,33 @@
         "Do not average down after the invalidation level is breached."
       ],
       "facts": {
-        "close": 262.0423889160156,
-        "atr14": 10.007628078392834,
-        "rsi14": 53.4422439740391,
-        "sma20": 260.0336181640625,
-        "sma50": 255.4968475341797,
-        "sma200": 246.94991188049318,
+        "close": 258.7799987792969,
+        "atr14": 9.84828702200213,
+        "rsi14": 51.038042204691486,
+        "sma20": 259.6924987792969,
+        "sma50": 255.69559967041016,
+        "sma200": 247.22199996948243,
         "prior_high20": 275.3399963378906,
         "prior_low20": 235.9600067138672,
         "low10": 235.9600067138672,
-        "volume_ratio": 0.6333846962271874,
-        "rs63": 0.059658769375961374,
-        "latest_high": 267.0,
-        "latest_low": 261.4100036621094,
-        "sma50_slope20": 1.7054473876953296,
+        "volume_ratio": 0.7232326831596784,
+        "rs63": 0.0410076407010016,
+        "latest_high": 260.9599914550781,
+        "latest_low": 255.17599487304688,
+        "sma50_slope20": 1.8047994995117165,
         "company_name": "Amazon.com, Inc.",
         "sector": "Consumer Cyclical",
         "industry": "Internet Retail",
-        "market_cap": 2833500602368,
+        "market_cap": 2798223884288,
         "revenue_growth": 0.121,
         "earnings_growth": -0.031,
         "profit_margin": 0.16900998,
         "free_cash_flow": -34731749376,
         "total_cash": 114226003968,
         "total_debt": 304840998912,
-        "trailing_pe": 21.183702,
-        "forward_pe": 23.983204,
-        "peg_ratio": 0.56,
+        "trailing_pe": 20.919968,
+        "forward_pe": 23.684616,
+        "peg_ratio": 0.57,
         "earnings_date": "2027-02-04T00:00:00",
         "currency": "USD",
         "website": "https://www.amazon.com",
@@ -623,9 +610,9 @@
         "shares_short_prior_month": 93656399,
         "float_shares": 9838333888,
         "shares_outstanding": 10813138306,
-        "52_week_change": 0.12952924,
+        "52_week_change": 0.14560688,
         "beta": 1.503,
-        "average_volume": 42109022,
+        "average_volume": 42595032,
         "short_risk_flags": [],
         "long_hard_pass": false,
         "short_hard_pass": false,
@@ -635,74 +622,74 @@
       },
       "news": [
         {
-          "title": "Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply",
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T20:11:23Z",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+          "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 – What we learned from Jensen's three-hour Senate hearing1:39 – Sozzi: \"This is not Nvidia six months ago\"3:32 – Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 – The security clearance Jensen didn't disclose6:01 – Not reading the room: the GTC \"sorry I was gone\" joke8:07 – Worse than Boeing and Zuckerberg? Why Congress isn't letting go10:00 – Government stake, breakup talk and the board getting called in11:22 – AMD up 6% and the \"Jensen discount\" on tech12:16 – Soundbite: Jensen on why Nvidia has no heir apparent14:34 – Soundbite: the Alice Wong and MegaSpeed timeline16:26 – Is Jensen still the right CEO?18:02 – What's next: Lutnick, Bessent, Rubio and the board20:38 – Tech decouples: Nasdaq up, Nvidia down, Amazon's chip edge21:53 – Can the AI trade survive without Nvidia's financing?24:29 – Soundbite: Sen. Kennedy's \"Do you think Elvis is still alive?\"26:02 – The genocide question and vague answers on Chinese officials27:18 – \"How can we trust you?\" and the Kimberly Powell problem31:04 – Trump weighs in on Truth Social; sign-off"
+        },
+        {
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T16:33:17Z",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+          "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\""
+        },
+        {
+          "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-02T16:52:15Z",
-          "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-matt-garman-says-the-ai-crunch-is-getting-worse-far-more-demand-than-supply-165215380.html",
-          "summary": "Amazon isn't seeing any signs that we're nearing peak AI demand."
+          "published": "2026-12-03T15:58:04Z",
+          "link": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html",
+          "summary": "Keep an eye on the growth rate in the AWS business for Amazon."
         },
         {
-          "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
+          "title": "What to know about Amazon's new open-source AI model 'Ergo'",
           "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T16:30:00Z",
-          "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA)."
+          "published": "2026-12-03T14:28:06Z",
+          "link": "https://finance.yahoo.com/video/what-to-know-about-amazons-new-open-source-ai-model-ergo-142806789.html",
+          "summary": "\"In The Loop\" host Ejaaz Ahamadeen takes a closer look at Amazon's (AMZN) new open-source frontier model \"Ergo.\""
         },
         {
-          "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T16:06:27Z",
-          "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html",
-          "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market."
-        },
-        {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+          "title": "Why Amazon, Nvidia, and Google are giving away AI models for free",
           "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:48:19Z",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year."
+          "published": "2026-12-03T14:23:05Z",
+          "link": "https://finance.yahoo.com/video/why-amazon-nvidia-and-google-are-giving-away-ai-models-for-free-142305921.html",
+          "summary": "Amazon (AMZN) released its first open-source AI model, Ergos; within hours, both Nvidia (NVDA) and Google (GOOG, GOOGL) released new models.\n\n\"In The Loop\" host Ejaaz Ahamadeen examines the strategy behind giving away AI models for free and what it could mean for closed-source models from OpenAI (OPAI.PVT) and Anthropic (ANT)."
         },
         {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+          "title": "Why Jeff Bezos gave his AI away for free",
           "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:30:56Z",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-          "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove."
+          "published": "2026-12-03T12:00:00Z",
+          "link": "https://finance.yahoo.com/video/why-jeff-bezos-gave-ai-120000543.html",
+          "summary": "Amazon just released Ergo, a 1.1-trillion-parameter AI model anyone can download for free, and Nvidia and Google followed within hours. Host Ejaaz Ahamadeen breaks down why tech's most profit-driven companies are giving AI away, why chipmakers are becoming AI labs, China's slipping open-source lead and who wins if AI gets commoditized."
         },
         {
-          "title": "How Nvidia and Amazon are chasing China's open-source AI lead",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T13:30:00Z",
-          "link": "https://finance.yahoo.com/video/nvidia-amazon-chasing-chinas-open-133000021.html",
-          "summary": "Deirdre Bosa takes a deeper dive into the open-source AI model race between the US and China."
+          "title": "Citi says Amazon's AWS could hit $1 trillion by 2032",
+          "publisher": "TheStreet",
+          "published": "2026-12-03T20:47:00Z",
+          "link": "https://www.thestreet.com/markets/citi-says-amazon-aws-could-hit-1-trillion-by-2032",
+          "summary": "AWS already has a $578 billion backlog, about 6.1 years of revenue. Citi expects cheaper AI to push it to $1 trillion by 2032."
         },
         {
-          "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-01T21:46:32Z",
-          "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html",
-          "summary": "Amazon AWS CEO Matt Garman is super bullish on the chip business."
+          "title": "Pentagon Official: “More Than 60% of Tokens” in America Run on Chinese Open Models. That’s Amazon’s Opening",
+          "publisher": "TIKR",
+          "published": "2026-12-03T20:34:22Z",
+          "link": "https://www.tikr.com/blog/pentagon-official-more-than-60-of-tokens-in-america-run-on-chinese-open-models-thats-amazons-opening?ref=yahoofinance&tlnk=yf-261203-h48xmcxq",
+          "summary": "Key TakeawaysPentagon official Emil Michael says more than 60% of AI tokens used in America run on Chinese open models, as Amazon releases Ergo, a free American open-weights model. That usage wasn’t going to Anthropic anyway, so Amazon can go after Alibaba’s Qwen without undercutting a partner it backs."
         },
         {
-          "title": "Amazon Revives Bold Financing Strategy Not Used Since 2000",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-02T16:55:34Z",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-revives-bold-financing-strategy-165534809.html",
-          "summary": "A familiar Wall Street strategy is making a comeback."
+          "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+          "publisher": "CX Dive",
+          "published": "2026-12-03T20:26:00Z",
+          "link": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/",
+          "summary": "Gabriele Masili will lead the company’s post-sales organization, supporting a shift at Qualtrics to use AI to anticipate customer needs and act on them right away."
         },
         {
-          "title": "Amazon releases free AI model aimed at Anthropic",
-          "publisher": "CoinDesk",
-          "published": "2026-12-02T16:48:52Z",
-          "link": "http://videos.coindesk.com/previews/S8gzawGF",
-          "summary": "Amazon released Ergo, a free, open-weight AI model built for coding and AI agents — the same ground Anthropic has staked out with Claude. The awkward part: Amazon is one of Anthropic's biggest backers, and Anthropic went public less than two weeks ago. CoinDesk's Uyen Truong hosts \"CoinDesk Daily.\""
-        },
-        {
-          "title": "Amazon makes a $100 million bet to solve a growing AI problem",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-02T16:33:29Z",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-makes-100-million-bet-163329921.html",
-          "summary": "Amazon Discovery Labs will focus on energy efficiency, quantum computing and new revenue opportunities for AWS."
+          "title": "Amazon orders 120 more Blue Origin launches for satellite network",
+          "publisher": "Investing.com",
+          "published": "2026-12-03T19:39:29Z",
+          "link": "https://finance.yahoo.com/technology/articles/amazon-orders-120-more-blue-193929625.html",
+          "summary": "Investing.com -- Amazon has placed an order for 120 additional launches with Blue Origin's New Glenn rocket to expand its Project Kuiper satellite internet constellation. The flights are scheduled to begin in 2029 and will deliver at least 5,000 next-generation satellites into low Earth orbit, according to a blog post published Thursday."
         }
       ],
       "warnings": [
@@ -714,17 +701,17 @@
         "bias": "NO TRADE",
         "evidence": [
           "Long score: 84.7/100; short score: 54.0/100.",
-          "Price 262.04 versus SMA20 260.03, SMA50 255.50, SMA200 246.95.",
-          "RSI14 53.4; SMA50 slope +1.71; volume ratio 0.63x.",
-          "Short execution plan: entry 260.91, stop 274.51, targets 233.72/220.12/206.53."
+          "Price 258.78 versus SMA20 259.69, SMA50 255.70, SMA200 247.22.",
+          "RSI14 51.0; SMA50 slope +1.80; volume ratio 0.72x.",
+          "Short execution plan: entry 254.68, stop 263.08, targets 237.89/229.49/221.09."
         ],
         "bullish_score": 84.7,
         "bearish_score": 54.0,
         "bearish_strategy": "Failed reclaim",
-        "bearish_trigger": 260.91,
-        "bearish_invalidation": 274.51,
-        "bearish_target_1": 233.72,
-        "bearish_target_2": 220.12,
+        "bearish_trigger": 254.68,
+        "bearish_invalidation": 263.08,
+        "bearish_target_1": 237.89,
+        "bearish_target_2": 229.49,
         "short_execution_allowed": true,
         "short_risk_flags": []
       },
@@ -738,11 +725,11 @@
     },
     {
       "ticker": "V",
-      "as_of": "2026-12-02T00:00:00-05:00",
+      "as_of": "2026-12-03T00:00:00-05:00",
       "status": "WATCH",
-      "score": 82.0,
+      "score": 78.7,
       "strategy": "Trend pullback",
-      "price": 431.92,
+      "price": 430.33,
       "gates": [
         {
           "name": "Portfolio risk",
@@ -761,26 +748,26 @@
           "score": 0,
           "max_score": 0,
           "evidence": [
-            "Benchmark close 738.87; SMA50 755.25; SMA200 731.88.",
-            "Twenty-session change in SMA50: -11.15.",
+            "Benchmark close 739.27; SMA50 754.68; SMA200 732.18.",
+            "Twenty-session change in SMA50: -11.77.",
             "Benchmark remains above SMA200, but intermediate confirmation is mixed."
           ]
         },
         {
           "name": "Technical (long)",
           "status": "PASS",
-          "score": 30.0,
+          "score": 26.7,
           "max_score": 30,
           "evidence": [
-            "Close 431.92; SMA20 421.19; SMA50 401.62; SMA200 351.49.",
-            "RSI14 62.1; ATR14 8.66 (2.0%); volume ratio 0.24x.",
-            "63-day relative strength vs SPY: +17.5%.",
+            "Close 430.33; SMA20 420.98; SMA50 403.03; SMA200 352.05.",
+            "RSI14 60.2; ATR14 8.81 (2.0%); volume ratio 0.76x.",
+            "63-day relative strength vs SPY: +18.0%.",
             "Selected strategy: Trend pullback.",
             "Passed: Price > SMA50 > SMA200.",
             "Passed: SMA50 is rising.",
             "Passed: Price is near SMA20.",
             "Passed: RSI is in the controlled pullback zone.",
-            "Passed: Latest close improved.",
+            "Failed: Latest close improved.",
             "Passed: 63-day relative strength beats SPY."
           ]
         },
@@ -804,11 +791,8 @@
           "max_score": 15,
           "evidence": [
             "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-01-26 (39 business day(s)).",
-            "Positive headline: Mastercard Boosts Shareholder Returns With Dividend Hike, $16B Buyback",
-            "Severe headline flag: Visa Ramps Up Fraud Defense: Time for You to Go on the Offensive?",
-            "Severe headline flag: Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch",
-            "Severe headline flag: AI Fraud Surge Altering The Investment Case For Visa (V)?"
+            "Next reported earnings date: 2027-01-26 (38 business day(s)).",
+            "Severe headline flag: Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?"
           ]
         },
         {
@@ -817,8 +801,8 @@
           "score": 7,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 35.1x.",
-            "Forward P/E: 25.2x.",
+            "Trailing P/E: 34.9x.",
+            "Forward P/E: 25.1x.",
             "PEG ratio: 2.05."
           ]
         },
@@ -828,7 +812,7 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "20-day average dollar volume: $3,052,496,579."
+            "20-day average dollar volume: $3,046,733,768."
           ]
         },
         {
@@ -837,9 +821,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "LONG entry 433.20; stop 416.86; risk/share 16.34.",
-            "Size 0.305 share(s); notional $132.13; planned risk $4.98.",
-            "Target 1 465.88; Target 2 482.22; Target 3 498.57; reward/risk 2.0:1."
+            "LONG entry 431.86; stop 416.57; risk/share 15.28.",
+            "Size 0.327 share(s); notional $141.22; planned risk $5.00.",
+            "Target 1 462.42; Target 2 477.70; Target 3 492.98; reward/risk 2.0:1."
           ]
         },
         {
@@ -848,9 +832,9 @@
           "score": 5.0,
           "max_score": 30,
           "evidence": [
-            "Close 431.92; SMA20 421.19; SMA50 401.62; SMA200 351.49.",
-            "RSI14 62.1; ATR14 8.66 (2.0%); volume ratio 0.24x.",
-            "63-day relative strength vs SPY: +17.5%.",
+            "Close 430.33; SMA20 420.98; SMA50 403.03; SMA200 352.05.",
+            "RSI14 60.2; ATR14 8.81 (2.0%); volume ratio 0.76x.",
+            "63-day relative strength vs SPY: +18.0%.",
             "Selected strategy: Failed reclaim.",
             "Failed: Price is below SMA200.",
             "Failed: Price lost SMA20 and SMA50.",
@@ -880,11 +864,8 @@
           "max_score": 15,
           "evidence": [
             "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-01-26 (39 business day(s)).",
-            "Positive headline against short thesis: Mastercard Boosts Shareholder Returns With Dividend Hike, $16B Buyback",
-            "Severe headline requires event-risk review: Visa Ramps Up Fraud Defense: Time for You to Go on the Offensive?",
-            "Severe headline requires event-risk review: Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch",
-            "Severe headline requires event-risk review: AI Fraud Surge Altering The Investment Case For Visa (V)?"
+            "Next reported earnings date: 2027-01-26 (38 business day(s)).",
+            "Severe headline requires event-risk review: Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?"
           ]
         },
         {
@@ -893,8 +874,8 @@
           "score": 7,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 35.1x.",
-            "Forward P/E: 25.2x.",
+            "Trailing P/E: 34.9x.",
+            "Forward P/E: 25.1x.",
             "PEG ratio: 2.05."
           ]
         },
@@ -904,7 +885,7 @@
           "score": 5.0,
           "max_score": 5,
           "evidence": [
-            "20-day average dollar volume: $3,052,496,579."
+            "20-day average dollar volume: $3,046,733,768."
           ]
         },
         {
@@ -922,9 +903,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "SHORT entry 426.21; stop 439.26; risk/share 13.05.",
-            "Size 0.383 share(s); notional $163.24; planned risk $5.00.",
-            "Target 1 400.11; Target 2 387.06; Target 3 374.01; reward/risk 2.0:1."
+            "SHORT entry 422.93; stop 438.02; risk/share 15.09.",
+            "Size 0.331 share(s); notional $139.99; planned risk $4.99.",
+            "Target 1 392.75; Target 2 377.66; Target 3 362.57; reward/risk 2.0:1."
           ]
         }
       ],
@@ -943,32 +924,32 @@
         "Do not average down after the invalidation level is breached."
       ],
       "facts": {
-        "close": 431.9150085449219,
-        "atr14": 8.662822650210822,
-        "rsi14": 62.068591628192124,
-        "sma20": 421.18883514404297,
-        "sma50": 401.6187774658203,
-        "sma200": 351.48757720947265,
+        "close": 430.3299865722656,
+        "atr14": 8.806360955324994,
+        "rsi14": 60.2283879733549,
+        "sma20": 420.97691345214844,
+        "sma50": 403.03223571777346,
+        "sma200": 352.0529252624512,
         "prior_high20": 441.4129311637065,
         "prior_low20": 400.739990234375,
         "low10": 400.739990234375,
-        "volume_ratio": 0.2407323454714717,
-        "rs63": 0.17549818198501277,
-        "latest_high": 432.7658996582031,
-        "latest_low": 426.64520263671875,
-        "sma50_slope20": 19.166111450195274,
+        "volume_ratio": 0.7643804141569432,
+        "rs63": 0.17975906546751186,
+        "latest_high": 431.4150085449219,
+        "latest_low": 423.3699951171875,
+        "sma50_slope20": 19.53290710449221,
         "company_name": "Visa Inc.",
         "sector": "Financial Services",
         "industry": "Credit Services",
-        "market_cap": 805867028480,
+        "market_cap": 802909716480,
         "revenue_growth": 0.132,
         "earnings_growth": 0.219,
         "profit_margin": 0.51203996,
         "free_cash_flow": 20983375872,
         "total_cash": 14083000320,
         "total_debt": 22954999808,
-        "trailing_pe": 35.058037,
-        "forward_pe": 25.210155,
+        "trailing_pe": 34.929382,
+        "forward_pe": 25.117641,
         "peg_ratio": 2.05,
         "earnings_date": "2027-01-26T00:00:00",
         "currency": "USD",
@@ -980,9 +961,9 @@
         "shares_short_prior_month": 20507586,
         "float_shares": 1699981136,
         "shares_outstanding": 1724473215,
-        "52_week_change": 0.28931165,
+        "52_week_change": 0.32409048,
         "beta": 0.786,
-        "average_volume": 6590527,
+        "average_volume": 6620183,
         "short_risk_flags": [],
         "long_hard_pass": false,
         "short_hard_pass": false,
@@ -992,74 +973,74 @@
       },
       "news": [
         {
+          "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
+          "publisher": "Zacks",
+          "published": "2026-12-03T17:11:00Z",
+          "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html",
+          "summary": "Visa's AI-powered fraud defenses blocked a surge in holiday scams, while stronger security could boost transaction volumes and expand revenues from risk management services."
+        },
+        {
+          "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
+          "publisher": "Zacks",
+          "published": "2026-12-03T13:31:00Z",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html",
+          "summary": "MA surges 39.5% in six months, outpacing Visa and AmEx, but can strong earnings and expanding services justify its premium valuation after the rally?"
+        },
+        {
+          "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who’s Right?",
+          "publisher": "TIKR",
+          "published": "2026-12-03T13:27:33Z",
+          "link": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8",
+          "summary": "Key TakeawaysFive big funds bought Starbucks (SBUX:NASDAQ) in the quarter ended Sept. 30, and six sold, led by Cartenna Capital’s $117 million add and Polen Capital’s $178 million cut."
+        },
+        {
+          "title": "Mastercard Stock And Payment Rivals Facing The Next Security Reset",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-03T13:11:30Z",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-stock-payment-rivals-facing-131130844.html",
+          "summary": "Crypto markets just took a hit after the NSA warned current encryption may not be safe forever. That shock is spilling into digital payments and card networks where every transaction relies on trust in the pipes. This shake up could punish some businesses and reward others that adapt fastest, creating a rare reset moment for investors. This article walks through 3 stocks exposed to that story and how the same headline can mean opportunity instead of just risk. The three stocks covered next..."
+        },
+        {
+          "title": "American Express Taps Fetch's 13 Million Users: What Lies Ahead?",
+          "publisher": "Zacks",
+          "published": "2026-12-03T12:26:00Z",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-taps-fetchs-13-122600443.html",
+          "summary": "AmEx taps Fetch's 13 million users with a no-annual-fee secured card, offering full rewards and a pathway to unsecured credit."
+        },
+        {
+          "title": "HSBC India launches Apple Pay for credit card customers",
+          "publisher": "Electronic Payments",
+          "published": "2026-12-03T11:47:35Z",
+          "link": "https://www.electronicpaymentsinternational.com/news/hsbc-india-launches-apple-pay-for-credit-card-customers/",
+          "summary": "The service is available to cardholders with Visa and Mastercard credit cards, allowing transactions in stores, in apps, and online through compatible Apple devices."
+        },
+        {
+          "title": "American Express Stock Closed at $10.26 in March 2009. $10,000 Invested Then Is Worth About $313,000.",
+          "publisher": "Motley Fool",
+          "published": "2026-12-02T22:15:02Z",
+          "link": "https://www.fool.com/investing/2026/12/02/american-express-stock-closed-at-usd10-26-in-march-2009-usd10-000-invested-then-is-worth-about-usd313-000/",
+          "summary": "The financial bellwether has been an evergreen investment."
+        },
+        {
+          "title": "Mastercard Just Raised Its Dividend 15%. Here’s How It Stacks Up Against Visa",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-02T20:47:28Z",
+          "link": "https://247wallst.com/investing/2026/12/02/mastercard-just-raised-its-dividend-15-heres-how-it-stacks-up-against-visa/",
+          "summary": "Visa and Mastercard trade at the same 27 times earnings, and both have beaten estimates six quarters running. Three tests of price, payout, and resilience reveal which network suits an investor who needs income, and which one rewards patience."
+        },
+        {
+          "title": "Buy-Now-Pay-Later Sezzle Eyes Breakout As Holiday Shopping Picks Up",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-02T17:58:35Z",
+          "link": "https://www.investors.com/research/sezzle-sezl-stock-buy-now-pay-later-breakout-holiday-shopping/?src=A00220&yptr=yahoo",
+          "summary": "The Minneapolis-based fintech company lets shoppers split purchases into interest free installments over several weeks."
+        },
+        {
           "title": "Why Is Mastercard (MA) Being Forced To Reveal UK Card Profit Details?",
           "publisher": "Simply Wall St.",
           "published": "2026-12-02T14:12:43Z",
           "link": "https://finance.yahoo.com/markets/stocks/articles/why-mastercard-ma-being-forced-141243065.html",
           "summary": "Mastercard (NYSE:MA) and Visa have been ordered by the UK Payment Systems Regulator to open detailed books on their UK card operations. The PSR requirement covers granular financial data on issuing and acquiring activities for UK cards, including profit breakdowns. The watchdog describes this as the first time it has sought this level of insight into the card networks' UK profitability. The PSR's new demand for UK card financial disclosures is only one piece of what matters for Mastercard's..."
-        },
-        {
-          "title": "Mastercard Boosts Shareholder Returns With Dividend Hike, $16B Buyback",
-          "publisher": "Zacks",
-          "published": "2026-12-02T12:12:00Z",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-boosts-shareholder-returns-dividend-121200524.html",
-          "summary": "MA raises its dividend by 15% and authorizes a $16 billion buyback, backed by strong earnings growth and cash reserves."
-        },
-        {
-          "title": "Visa Ramps Up Fraud Defense: Time for You to Go on the Offensive?",
-          "publisher": "Zacks",
-          "published": "2026-12-02T11:39:00Z",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-ramps-fraud-defense-time-113900556.html",
-          "summary": "V is expanding its fraud defenses to capture revenues beyond card processing, but how much of that growth potential is already baked into its share price?"
-        },
-        {
-          "title": "Visa completes $2.4bn acquisition of fraud intelligence firm BioCatch",
-          "publisher": "Electronic Payments",
-          "published": "2026-12-02T11:08:06Z",
-          "link": "https://www.electronicpaymentsinternational.com/news/visa-completes-2-4bn-acquisition-of-fraud-intelligence-firm-biocatch/",
-          "summary": "The technology will help clients detect account takeovers, scams, money mules, and application fraud."
-        },
-        {
-          "title": "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One.",
-          "publisher": "Motley Fool",
-          "published": "2026-12-02T10:50:02Z",
-          "link": "https://www.fool.com/investing/2026/12/02/visa-has-had-5-declines-of-20-or-more-since-going-public-in-2008-it-set-a-new-high-after-each-one/",
-          "summary": "Visa stock has jumped some 46% since March."
-        },
-        {
-          "title": "PSR tightens oversight of Mastercard and Visa’s UK card operations",
-          "publisher": "Electronic Payments",
-          "published": "2026-12-02T07:37:33Z",
-          "link": "https://www.electronicpaymentsinternational.com/news/psr-tightens-oversight-mastercard-visa-card-operations/",
-          "summary": "The first Regulatory Financial Statements are due by 1 December 2027 and must cover financial information for 2024 to 2026."
-        },
-        {
-          "title": "AI Fraud Surge Altering The Investment Case For Visa (V)?",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-01T22:09:54Z",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-fraud-surge-altering-investment-220954758.html",
-          "summary": "Visa has reported a sharp rise in AI driven cyberattacks across its payments network this year and has completed the acquisition of fraud intelligence provider BioCatch, integrating behavioral analytics into its existing cyber, risk, and security tools. The combination of Visa’s biannual threats report, record holiday transaction volumes, and the BioCatch purchase highlights how fraud prevention is becoming both a core operating cost and a product feature rather than a back office..."
-        },
-        {
-          "title": "The key AI worry that Visa’s BioCatch deal aims to solve",
-          "publisher": "American Banker",
-          "published": "2026-12-01T20:45:02Z",
-          "link": "https://www.americanbanker.com/payments/news/the-key-ai-worry-that-visa-s-biocatch-deal-aims-to-solve",
-          "summary": "The payments giant closed its $2.4 billion acquisition of BioCatch, a behavior intelligence and fraud prevention platform, on Tuesday. It’s a move that pushes Visa further from its core network position and comes at a time when banks are increasingly concerned about how AI agents interact with their systems."
-        },
-        {
-          "title": "How Arvest is boosting Visa’s ‘non-payment’ strategy",
-          "publisher": "American Banker",
-          "published": "2026-12-01T20:04:57Z",
-          "link": "https://www.americanbanker.com/news/how-arvest-is-boosting-visa-s-non-payment-strategy",
-          "summary": "The Arkansas bank is an early adopter of a new digital processing platform, part of a strategy at the card network to diversify revenue sources beyond swipe fees."
-        },
-        {
-          "title": "How Much Of Visa Stock Rides On Its Bank Deals?",
-          "publisher": "Trefis",
-          "published": "2026-12-01T18:20:39Z",
-          "link": "https://www.trefis.com/stock/v/articles/630167/how-much-of-visa-stock-rides-on-its-bank-deals/2026-12-01",
-          "summary": "If you own Visa, the number to keep an eye on is what the company pays its own clients. Visa's client incentives grew 21% in the quarter that ended in September, while its net revenue grew 13%. With the stock trading close to its highest close of the past year, the open question is how long that gap can run before it shows up in profits."
         }
       ],
       "warnings": [
@@ -1070,22 +1051,22 @@
       "directional_view": {
         "bias": "NO TRADE",
         "evidence": [
-          "Long score: 82.0/100; short score: 40.0/100.",
-          "Price 431.92 versus SMA20 421.19, SMA50 401.62, SMA200 351.49.",
-          "RSI14 62.1; SMA50 slope +19.17; volume ratio 0.24x.",
-          "Short execution plan: entry 426.21, stop 439.26, targets 400.11/387.06/374.01."
+          "Long score: 78.7/100; short score: 40.0/100.",
+          "Price 430.33 versus SMA20 420.98, SMA50 403.03, SMA200 352.05.",
+          "RSI14 60.2; SMA50 slope +19.53; volume ratio 0.76x.",
+          "Short execution plan: entry 422.93, stop 438.02, targets 392.75/377.66/362.57."
         ],
-        "bullish_score": 82.0,
+        "bullish_score": 78.7,
         "bearish_score": 40.0,
         "bearish_strategy": "Failed reclaim",
-        "bearish_trigger": 426.21,
-        "bearish_invalidation": 439.26,
-        "bearish_target_1": 400.11,
-        "bearish_target_2": 387.06,
+        "bearish_trigger": 422.93,
+        "bearish_invalidation": 438.02,
+        "bearish_target_1": 392.75,
+        "bearish_target_2": 377.66,
         "short_execution_allowed": true,
         "short_risk_flags": []
       },
-      "long_score": 82.0,
+      "long_score": 78.7,
       "short_score": 40.0,
       "recommendation": "NO TRADE",
       "confidence": "MEDIUM",
@@ -1094,12 +1075,12 @@
       "short_strategy": "Failed reclaim"
     },
     {
-      "ticker": "JPM",
-      "as_of": "2026-12-02T00:00:00-05:00",
+      "ticker": "GOOGL",
+      "as_of": "2026-12-03T00:00:00-05:00",
       "status": "WATCH",
-      "score": 79.3,
+      "score": 73.3,
       "strategy": "Trend pullback",
-      "price": 325.94,
+      "price": 291.71,
       "gates": [
         {
           "name": "Portfolio risk",
@@ -1118,8 +1099,8 @@
           "score": 0,
           "max_score": 0,
           "evidence": [
-            "Benchmark close 738.87; SMA50 755.25; SMA200 731.88.",
-            "Twenty-session change in SMA50: -11.15.",
+            "Benchmark close 739.27; SMA50 754.68; SMA200 732.18.",
+            "Twenty-session change in SMA50: -11.77.",
             "Benchmark remains above SMA200, but intermediate confirmation is mixed."
           ]
         },
@@ -1129,9 +1110,9 @@
           "score": 13.3,
           "max_score": 30,
           "evidence": [
-            "Close 325.94; SMA20 330.47; SMA50 333.12; SMA200 323.34.",
-            "RSI14 46.6; ATR14 7.39 (2.3%); volume ratio 0.23x.",
-            "63-day relative strength vs SPY: -4.8%.",
+            "Close 291.71; SMA20 285.14; SMA50 312.49; SMA200 335.69.",
+            "RSI14 49.0; ATR14 11.18 (3.8%); volume ratio 0.71x.",
+            "63-day relative strength vs SPY: -10.6%.",
             "Selected strategy: Trend pullback.",
             "Failed: Price > SMA50 > SMA200.",
             "Failed: SMA50 is rising.",
@@ -1143,14 +1124,15 @@
         },
         {
           "name": "Fundamentals (long)",
-          "status": "PASS",
-          "score": 21.0,
+          "status": "CAUTION",
+          "score": 15.0,
           "max_score": 25,
           "evidence": [
-            "Revenue Growth: 10.2%.",
-            "Earnings Growth: 9.9%.",
-            "Profit Margin: 34.6%.",
-            "Debt-to-cash ratio: 0.84x."
+            "Revenue Growth: 24.7%.",
+            "Earnings Growth: -25.3%.",
+            "Profit Margin: 50.0%.",
+            "Free Cash Flow: $-1,162,499,968.",
+            "Debt-to-cash ratio: 0.57x."
           ]
         },
         {
@@ -1160,7 +1142,7 @@
           "max_score": 15,
           "evidence": [
             "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-01-14 (31 business day(s))."
+            "Next reported earnings date: 2027-02-03 (44 business day(s))."
           ]
         },
         {
@@ -1169,9 +1151,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 13.6x.",
-            "Forward P/E: 12.7x.",
-            "PEG ratio: 1.58."
+            "Trailing P/E: 15.1x.",
+            "Forward P/E: 18.9x.",
+            "PEG ratio: 0.51."
           ]
         },
         {
@@ -1180,7 +1162,7 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "20-day average dollar volume: $2,331,868,614."
+            "20-day average dollar volume: $10,921,768,265."
           ]
         },
         {
@@ -1189,39 +1171,40 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "LONG entry 330.26; stop 305.48; risk/share 24.78.",
-            "Size 0.201 share(s); notional $66.38; planned risk $4.98.",
-            "Target 1 379.81; Target 2 404.59; Target 3 429.37; reward/risk 2.0:1."
+            "LONG entry 292.71; stop 279.55; risk/share 13.16.",
+            "Size 0.379 share(s); notional $110.94; planned risk $4.99.",
+            "Target 1 319.03; Target 2 332.19; Target 3 345.35; reward/risk 2.0:1."
           ]
         },
         {
           "name": "Technical (short)",
           "status": "FAIL",
-          "score": 21.1,
+          "score": 18.0,
           "max_score": 30,
           "evidence": [
-            "Close 325.94; SMA20 330.47; SMA50 333.12; SMA200 323.34.",
-            "RSI14 46.6; ATR14 7.39 (2.3%); volume ratio 0.23x.",
-            "63-day relative strength vs SPY: -4.8%.",
-            "Selected strategy: Bearish trend.",
-            "Passed: Price < SMA20 < SMA50.",
-            "Failed: SMA50 is below SMA200.",
-            "Passed: SMA50 is falling.",
-            "Passed: RSI is below 50.",
-            "Failed: Latest close weakened.",
-            "Passed: 63-day relative strength trails SPY."
+            "Close 291.71; SMA20 285.14; SMA50 312.49; SMA200 335.69.",
+            "RSI14 49.0; ATR14 11.18 (3.8%); volume ratio 0.71x.",
+            "63-day relative strength vs SPY: -10.6%.",
+            "Selected strategy: Failed reclaim.",
+            "Passed: Price is below SMA200.",
+            "Failed: Price lost SMA20 and SMA50.",
+            "Passed: A recent rally created a failed reclaim.",
+            "Passed: RSI confirms weakness.",
+            "Passed: Relative strength is negative.",
+            "Failed: Volume confirms the failed reclaim."
           ]
         },
         {
           "name": "Fundamentals (short)",
           "status": "FAIL",
-          "score": 0.0,
+          "score": 10.0,
           "max_score": 25,
           "evidence": [
-            "Revenue Growth: 10.2%.",
-            "Earnings Growth: 9.9%.",
-            "Profit Margin: 34.6%.",
-            "Debt-to-cash ratio: 0.84x."
+            "Revenue Growth: 24.7%.",
+            "Earnings Growth: -25.3%.",
+            "Profit Margin: 50.0%.",
+            "Free Cash Flow: $-1,162,499,968.",
+            "Debt-to-cash ratio: 0.57x."
           ]
         },
         {
@@ -1231,7 +1214,7 @@
           "max_score": 15,
           "evidence": [
             "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-01-14 (31 business day(s))."
+            "Next reported earnings date: 2027-02-03 (44 business day(s))."
           ]
         },
         {
@@ -1240,9 +1223,9 @@
           "score": 2,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 13.6x.",
-            "Forward P/E: 12.7x.",
-            "PEG ratio: 1.58."
+            "Trailing P/E: 15.1x.",
+            "Forward P/E: 18.9x.",
+            "PEG ratio: 0.51."
           ]
         },
         {
@@ -1251,7 +1234,7 @@
           "score": 5.0,
           "max_score": 5,
           "evidence": [
-            "20-day average dollar volume: $2,331,868,614."
+            "20-day average dollar volume: $10,921,768,265."
           ]
         },
         {
@@ -1269,9 +1252,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "SHORT entry 324.35; stop 334.16; risk/share 9.81.",
-            "Size 0.509 share(s); notional $165.09; planned risk $5.00.",
-            "Target 1 304.72; Target 2 294.91; Target 3 285.10; reward/risk 2.0:1."
+            "SHORT entry 288.21; stop 300.54; risk/share 12.32.",
+            "Size 0.405 share(s); notional $116.73; planned risk $4.99.",
+            "Target 1 263.57; Target 2 251.25; Target 3 238.92; reward/risk 2.0:1."
           ]
         }
       ],
@@ -1290,46 +1273,46 @@
         "Do not average down after the invalidation level is breached."
       ],
       "facts": {
-        "close": 325.9389953613281,
-        "atr14": 7.394130687602006,
-        "rsi14": 46.57289328569922,
-        "sma20": 330.4669464111328,
-        "sma50": 333.11559204101565,
-        "sma200": 323.33915618896486,
-        "prior_high20": 359.79998779296875,
-        "prior_low20": 309.17999267578125,
-        "low10": 309.17999267578125,
-        "volume_ratio": 0.23395030089784513,
-        "rs63": -0.04848068032210928,
-        "latest_high": 329.8900146484375,
-        "latest_low": 324.7200927734375,
-        "sma50_slope20": -8.580742797851542,
-        "company_name": "JPMorgan Chase & Co.",
-        "sector": "Financial Services",
-        "industry": "Banks - Diversified",
-        "market_cap": 865489715200,
-        "revenue_growth": 0.102,
-        "earnings_growth": 0.099,
-        "profit_margin": 0.34592,
-        "free_cash_flow": null,
-        "total_cash": 1591950966784,
-        "total_debt": 1335691968512,
-        "trailing_pe": 13.59658,
-        "forward_pe": 12.691016,
-        "peg_ratio": 1.58,
-        "earnings_date": "2027-01-14T00:00:00",
+        "close": 291.7099914550781,
+        "atr14": 11.18055748942536,
+        "rsi14": 49.00342440341353,
+        "sma20": 285.14000244140624,
+        "sma50": 312.49300048828127,
+        "sma200": 335.6880914306641,
+        "prior_high20": 304.9700012207031,
+        "prior_low20": 262.7300109863281,
+        "low10": 262.7300109863281,
+        "volume_ratio": 0.7145259498312918,
+        "rs63": -0.10622366300886998,
+        "latest_high": 292.1499938964844,
+        "latest_low": 288.7720031738281,
+        "sma50_slope20": -22.710380859374993,
+        "company_name": "Alphabet Inc.",
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "market_cap": 3586282487808,
+        "revenue_growth": 0.247,
+        "earnings_growth": -0.253,
+        "profit_margin": 0.50031,
+        "free_cash_flow": -1162499968,
+        "total_cash": 265098002432,
+        "total_debt": 150330998784,
+        "trailing_pe": 15.130186,
+        "forward_pe": 18.933367,
+        "peg_ratio": 0.51,
+        "earnings_date": "2027-02-03T00:00:00",
         "currency": "USD",
-        "website": "https://www.jpmorganchase.com",
-        "business_summary": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management. The company offers deposit, investment and lending products, and cash management; mortgage origination and servicing activities; residential mortgages and home equity loans; and credit cards, payment solutions, travel services, merchant offers, lifestyle benefits, auto loans, and leases to consumers and small businesses through bank branches, ATMs, and digital and telephone banking. It also provides investment banking, market-making, financing, custody, and securities products and services; corporate strategy and structure advisory, equity and debt market capital-raising, and loan origination and syndication services; cash and derivative instruments, risk management solutions, prime brokerage, clearing, and research; and fund services, liquidity and trading services, and data solutions products for large corporations, financial institutions, merchants, start-ups, small and midsized companies, local governments, municipalities, nonprofits, and commercial real estate clients. In addition, the company offers multi-asset investment management solutions in equities, fixed income, alternatives, and money market funds to institutional clients and retail investors; retirement products and services, estate planning, lending, deposits, and investment management products to high-net-worth clients; and financial transaction processing. JPMorgan Chase & Co. was founded in 1799 and is headquartered in New York, New York.",
-        "short_percent_of_float": 0.009,
-        "short_ratio": 3.37,
-        "shares_short": 23836236,
-        "shares_short_prior_month": 25598896,
-        "float_shares": 2641508223,
-        "shares_outstanding": 2655609509,
-        "52_week_change": 0.038381457,
-        "beta": 1.02,
-        "average_volume": 7490170,
+        "website": "https://abc.xyz",
+        "business_summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
+        "short_percent_of_float": 0.0134000005,
+        "short_ratio": 2.06,
+        "shares_short": 78649008,
+        "shares_short_prior_month": 78436901,
+        "float_shares": 10951986960,
+        "shares_outstanding": 5888000000,
+        "52_week_change": -0.08182734,
+        "beta": 1.226,
+        "average_volume": 33585111,
         "short_risk_flags": [],
         "long_hard_pass": false,
         "short_hard_pass": false,
@@ -1339,74 +1322,74 @@
       },
       "news": [
         {
-          "title": "JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-02T16:16:25Z",
-          "link": "https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/",
-          "summary": "Three Wall Street banks now see the Fed hiking again, but the sharper threat to retirees is inflation squeezing companies that cannot raise prices. Four dividend payers passed that test in their latest earnings, and one even profits from higher rates."
+          "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
+          "publisher": "Motley Fool",
+          "published": "2026-12-03T21:05:01Z",
+          "link": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
+          "summary": "Alphabet's stock isn't as cheap as it appears."
         },
         {
-          "title": "The Fed May Try to Shock Markets With a Half-Point Hike. Here’s What Stocks Did After the Last Surprises.",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-02T15:10:28Z",
-          "link": "https://247wallst.com/investing/2026/12/02/the-fed-may-try-to-shock-markets-with-a-half-point-hike-heres-what-stocks-did-after-the-last-surprises/",
-          "summary": "Fed Governor Christopher Waller wants to \"shock people\" with a bigger rate hike, but traders aren't buying it. Three past Fed surprises split Wall Street into winners and losers, and one stock may signal which path comes next."
+          "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+          "publisher": "Motley Fool",
+          "published": "2026-12-03T20:35:01Z",
+          "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
+          "summary": "Berkshire's cash and Treasury bills are worth nearly double its stakes in four of its largest stock holdings combined."
         },
         {
-          "title": "Jamie Dimon Reveals What Most Investors Get Wrong About Warren Buffett",
-          "publisher": "Benzinga Prediction Markets",
-          "published": "2026-12-02T14:45:10Z",
-          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63788806/jamie-dimon-warren-buffett-investing?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-          "summary": "JPMorgan Chase & Co. (NYSE:JPM) CEO Jamie Dimon says Warren Buffett’s ability to make investment decisions in five minutes had less to do with instinct, and more to do with decades of preparation. Speaking to CNBC following Buffett’s death on..."
-        },
-        {
-          "title": "J.P. Morgan’s Top Forestry & Packaging Picks for 2027",
-          "publisher": "Investing.com",
-          "published": "2026-12-02T14:35:44Z",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-top-forestry-143544195.html",
-          "summary": "Investing.com -- J.P. Morgan has taken a broadly bearish stance on the EMEA Forestry, Paper & Packaging sector heading into 2027, citing concerns over pulp prices and graphic paper margins. However, the bank remains selective, identifying four Overweight-rated stocks tied largely to the U.S. corrugated packaging market, which is undergoing a structural capacity rationalization expected to support a multi-year upward pricing cycle."
-        },
-        {
-          "title": "A $28 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-          "publisher": "TIKR",
-          "published": "2026-12-02T14:32:42Z",
-          "link": "https://www.tikr.com/blog/a-28-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261202-f7r55jf5",
-          "summary": "Key TakeawaysA $28 billion fund nearly doubled its JPMorgan Chase stake, opened a new position in Unilever and added to Johnson & Johnson in the third quarter. All three businesses cover their dividends, with yields from 2."
-        },
-        {
-          "title": "JPMorgan Launches Insights IQ: Can AI Drive Asset Management Growth?",
-          "publisher": "Zacks",
-          "published": "2026-12-02T14:15:00Z",
-          "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-launches-insights-iq-ai-141500493.html",
-          "summary": "JPM's Insights IQ gives advisors easier access to proprietary market research. Can the AI tool help attract assets and grow recurring management fees?"
-        },
-        {
-          "title": "Will Bond Rigging Settlement Change JPMorgan Stock Narrative",
+          "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
           "publisher": "Simply Wall St.",
-          "published": "2026-12-02T14:12:10Z",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bond-rigging-settlement-change-jpmorgan-141210512.html",
-          "summary": "JPMorgan Chase and several other Wall Street banks agreed to pay more than US$400 million to settle past allegations of colluding to rig interest rates on municipal bonds, resolving long running claims tied to bidding processes for U.S. public borrowers. The settlement highlights ongoing legal and compliance costs as a real business pressure for JPMorgan Chase, and it adds to regulatory scrutiny that can influence capital allocation and operational priorities across its broad banking and..."
+          "published": "2026-12-03T20:14:39Z",
+          "link": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
+          "summary": "Alphabet (NasdaqGS:GOOGL) plans to invest US$17b in a new Google data center campus in Georgia, announced in early December 2026. The project comes as Georgia officials debate a temporary pause on new data centers and expand oversight of large computing facilities. Google states it will fund its own grid upgrades and power supply for the campus to address energy and infrastructure concerns. The US$17b Georgia data center campus decision is worth weighing against the rest of our findings on..."
         },
         {
-          "title": "4 “Unstoppable” Dividend Stocks Wall Street Is Quietly Loading Up On for 2027",
+          "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
           "publisher": "24/7 Wall St.",
-          "published": "2026-12-02T14:02:19Z",
-          "link": "https://247wallst.com/investing/2026/12/02/4-unstoppable-dividend-stocks-wall-street-is-quietly-loading-up-on-for-2027/",
-          "summary": "Four dividend payers have analysts leaning Buy and institutions owning over 72% of each. But the risks Wall Street is underweighting differ sharply, and only two names pair real upside with payouts that look truly safe. Which ones?"
+          "published": "2026-12-03T20:11:29Z",
+          "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
+          "summary": "Jim Cramer admits he doesn't care for one hot memory stock, even as a chart analyst makes the bullish case for it. His preference comes down to quality, and a looming Fed decision could test it."
         },
         {
-          "title": "The Real AI Bottleneck Isn’t New Fabs—It’s ASML Slots Priced Into 2030",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-02T13:45:34Z",
-          "link": "https://247wallst.com/investing/2026/12/02/the-real-ai-bottleneck-isnt-new-fabs-its-asml-slots-priced-into-2030/",
-          "summary": "Chipmakers can pour concrete and sign power deals on their own schedule, but one supplier makes them wait in line. Customers are now paying painful deposits to reserve a place, and a Washington proposal could still upend it."
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T20:11:23Z",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+          "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 – What we learned from Jensen's three-hour Senate hearing1:39 – Sozzi: \"This is not Nvidia six months ago\"3:32 – Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 – The security clearance Jensen didn't disclose6:01 – Not reading the room: the GTC \"sorry I was gone\" joke8:07 – Worse than Boeing and Zuckerberg? Why Congress isn't letting go10:00 – Government stake, breakup talk and the board getting called in11:22 – AMD up 6% and the \"Jensen discount\" on tech12:16 – Soundbite: Jensen on why Nvidia has no heir apparent14:34 – Soundbite: the Alice Wong and MegaSpeed timeline16:26 – Is Jensen still the right CEO?18:02 – What's next: Lutnick, Bessent, Rubio and the board20:38 – Tech decouples: Nasdaq up, Nvidia down, Amazon's chip edge21:53 – Can the AI trade survive without Nvidia's financing?24:29 – Soundbite: Sen. Kennedy's \"Do you think Elvis is still alive?\"26:02 – The genocide question and vague answers on Chinese officials27:18 – \"How can we trust you?\" and the Kimberly Powell problem31:04 – Trump weighs in on Truth Social; sign-off"
         },
         {
-          "title": "Jamie Dimon Urges More Caution On Risk Amid 'Very Complex Environment' Of Wars, Oil, Deficits",
-          "publisher": "Stocktwits",
-          "published": "2026-12-02T13:45:05Z",
-          "link": "https://stocktwits.com/news-articles/markets/equity/jamie-dimon-urges-more-caution-on-risk-amid-very-complex-environment-of-wars-oil-deficits/cN5TkOOR9pk",
-          "summary": "In an interview with CNBC, Dimon cited Ukraine, deficits, wars, Iran, and oil as sources of added complexity for business."
+          "title": "Waymo eyes $140 billion valuation in $500 million employee share sale - Bloomberg",
+          "publisher": "Investing.com",
+          "published": "2026-12-03T20:09:29Z",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/waymo-eyes-140-billion-valuation-200929635.html",
+          "summary": "Investing.com -- Alphabet’s Waymo is discussing a $500 million employee share sale that would value the autonomous-driving company at approximately $140 billion, Bloomberg reported Thursday."
+        },
+        {
+          "title": "Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks",
+          "publisher": "Barrons.com",
+          "published": "2026-12-03T19:51:00Z",
+          "link": "https://www.barrons.com/articles/quantum-stocks-encryption-threat-ec023c21?siteid=yhoof2&yptr=yahoo",
+          "summary": "Federal agencies and major artificial-intelligence companies alike are rushing to adopt post-quantum encryption standards, sparking a rally in quantum stocks."
+        },
+        {
+          "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
+          "publisher": "Moby",
+          "published": "2026-12-03T19:34:47Z",
+          "link": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
+          "summary": "Bitcoin fell almost $10,000 last night after the NSA to Elon Musk fudded Bitcoin"
+        },
+        {
+          "title": "Mark Cuban Once Picked Up Warren Buffett’s Dairy Queen Tab: ‘Nothing Was Better Than Eating Ice Cream and Talking About Everything’",
+          "publisher": "Benzinga",
+          "published": "2026-12-03T19:30:05Z",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-once-picked-warren-193005843.html",
+          "summary": "Quick Read Warren Buffett’s daily routine reportedly includes Diet Coke and breakfast at McDonald’s, reflecting his famously consistent eating habits. His investment portfolio looks different: Berkshire Hathaway holds major stakes in companies including Apple, American Express, Coca-Cola and Alphabet. Have..."
+        },
+        {
+          "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
+          "publisher": "TheStreet",
+          "published": "2026-12-03T19:10:00Z",
+          "link": "https://www.thestreet.com/crypto/markets/crypto-billionaire-presses-cloudflare-ceo-over-mysterious-government-briefing",
+          "summary": "Cloudflare’s CEO says he was briefed on something big, but won’t say what."
         }
       ],
       "warnings": [
@@ -1417,36 +1400,36 @@
       "directional_view": {
         "bias": "NO TRADE",
         "evidence": [
-          "Long score: 79.3/100; short score: 58.1/100.",
-          "Price 325.94 versus SMA20 330.47, SMA50 333.12, SMA200 323.34.",
-          "RSI14 46.6; SMA50 slope -8.58; volume ratio 0.23x.",
-          "Short execution plan: entry 324.35, stop 334.16, targets 304.72/294.91/285.10."
+          "Long score: 73.3/100; short score: 65.0/100.",
+          "Price 291.71 versus SMA20 285.14, SMA50 312.49, SMA200 335.69.",
+          "RSI14 49.0; SMA50 slope -22.71; volume ratio 0.71x.",
+          "Short execution plan: entry 288.21, stop 300.54, targets 263.57/251.25/238.92."
         ],
-        "bullish_score": 79.3,
-        "bearish_score": 58.1,
-        "bearish_strategy": "Bearish trend",
-        "bearish_trigger": 324.35,
-        "bearish_invalidation": 334.16,
-        "bearish_target_1": 304.72,
-        "bearish_target_2": 294.91,
+        "bullish_score": 73.3,
+        "bearish_score": 65.0,
+        "bearish_strategy": "Failed reclaim",
+        "bearish_trigger": 288.21,
+        "bearish_invalidation": 300.54,
+        "bearish_target_1": 263.57,
+        "bearish_target_2": 251.25,
         "short_execution_allowed": true,
         "short_risk_flags": []
       },
-      "long_score": 79.3,
-      "short_score": 58.1,
+      "long_score": 73.3,
+      "short_score": 65.0,
       "recommendation": "NO TRADE",
       "confidence": "MEDIUM",
       "selected_direction": "NONE",
       "long_strategy": "Trend pullback",
-      "short_strategy": "Bearish trend"
+      "short_strategy": "Failed reclaim"
     },
     {
-      "ticker": "RDW",
-      "as_of": "2026-12-02T00:00:00-05:00",
+      "ticker": "NVDA",
+      "as_of": "2026-12-03T00:00:00-05:00",
       "status": "WATCH",
-      "score": 74.0,
+      "score": 67.0,
       "strategy": "Bearish trend",
-      "price": 6.95,
+      "price": 150.57,
       "gates": [
         {
           "name": "Portfolio risk",
@@ -1465,8 +1448,355 @@
           "score": 0,
           "max_score": 0,
           "evidence": [
-            "Benchmark close 738.87; SMA50 755.25; SMA200 731.88.",
-            "Twenty-session change in SMA50: -11.15.",
+            "Benchmark close 739.27; SMA50 754.68; SMA200 732.18.",
+            "Twenty-session change in SMA50: -11.77.",
+            "Benchmark remains above SMA200, but intermediate confirmation is mixed."
+          ]
+        },
+        {
+          "name": "Technical (long)",
+          "status": "FAIL",
+          "score": 5.0,
+          "max_score": 30,
+          "evidence": [
+            "Close 150.57; SMA20 158.99; SMA50 196.12; SMA200 201.46.",
+            "RSI14 39.3; ATR14 11.33 (7.5%); volume ratio 0.69x.",
+            "63-day relative strength vs SPY: -29.8%.",
+            "Selected strategy: Recovery/reclaim.",
+            "Failed: Price remains above SMA200.",
+            "Failed: Price reclaimed SMA20 and SMA50.",
+            "Passed: A recent correction created a genuine reclaim.",
+            "Failed: RSI supports recovery.",
+            "Failed: Relative strength is positive.",
+            "Failed: Volume confirms the reclaim."
+          ]
+        },
+        {
+          "name": "Fundamentals (long)",
+          "status": "PASS",
+          "score": 25.0,
+          "max_score": 25,
+          "evidence": [
+            "Revenue Growth: 103.2%.",
+            "Earnings Growth: 107.7%.",
+            "Profit Margin: 62.5%.",
+            "Free Cash Flow: $99,241,377,792.",
+            "Debt-to-cash ratio: 0.39x."
+          ]
+        },
+        {
+          "name": "News/catalyst (long)",
+          "status": "PASS",
+          "score": 15.0,
+          "max_score": 15,
+          "evidence": [
+            "Reviewed 10 headline(s) published in the last seven days.",
+            "Next reported earnings date: 2027-02-24 (59 business day(s))."
+          ]
+        },
+        {
+          "name": "Valuation (long)",
+          "status": "PASS",
+          "score": 10,
+          "max_score": 10,
+          "evidence": [
+            "Trailing P/E: 16.2x.",
+            "Forward P/E: 9.1x.",
+            "PEG ratio: 0.17."
+          ]
+        },
+        {
+          "name": "Liquidity/execution",
+          "status": "PASS",
+          "score": 10,
+          "max_score": 10,
+          "evidence": [
+            "20-day average dollar volume: $60,113,926,987."
+          ]
+        },
+        {
+          "name": "Risk/setup (long)",
+          "status": "FAIL",
+          "score": 0,
+          "max_score": 10,
+          "evidence": [
+            "No valid entry and stop plan could be calculated."
+          ]
+        },
+        {
+          "name": "Technical (short)",
+          "status": "PASS",
+          "score": 30.0,
+          "max_score": 30,
+          "evidence": [
+            "Close 150.57; SMA20 158.99; SMA50 196.12; SMA200 201.46.",
+            "RSI14 39.3; ATR14 11.33 (7.5%); volume ratio 0.69x.",
+            "63-day relative strength vs SPY: -29.8%.",
+            "Selected strategy: Bearish trend.",
+            "Passed: Price < SMA20 < SMA50.",
+            "Passed: SMA50 is below SMA200.",
+            "Passed: SMA50 is falling.",
+            "Passed: RSI is below 50.",
+            "Passed: Latest close weakened.",
+            "Passed: 63-day relative strength trails SPY."
+          ]
+        },
+        {
+          "name": "Fundamentals (short)",
+          "status": "FAIL",
+          "score": 0.0,
+          "max_score": 25,
+          "evidence": [
+            "Revenue Growth: 103.2%.",
+            "Earnings Growth: 107.7%.",
+            "Profit Margin: 62.5%.",
+            "Free Cash Flow: $99,241,377,792.",
+            "Debt-to-cash ratio: 0.39x."
+          ]
+        },
+        {
+          "name": "News/catalyst (short)",
+          "status": "PASS",
+          "score": 15.0,
+          "max_score": 15,
+          "evidence": [
+            "Reviewed 10 headline(s) published in the last seven days.",
+            "Next reported earnings date: 2027-02-24 (59 business day(s))."
+          ]
+        },
+        {
+          "name": "Valuation (short)",
+          "status": "FAIL",
+          "score": 2,
+          "max_score": 10,
+          "evidence": [
+            "Trailing P/E: 16.2x.",
+            "Forward P/E: 9.1x.",
+            "PEG ratio: 0.17."
+          ]
+        },
+        {
+          "name": "Liquidity/execution (short)",
+          "status": "PASS",
+          "score": 5.0,
+          "max_score": 5,
+          "evidence": [
+            "20-day average dollar volume: $60,113,926,987."
+          ]
+        },
+        {
+          "name": "Short squeeze risk",
+          "status": "PASS",
+          "score": 5.0,
+          "max_score": 5,
+          "evidence": [
+            "No major short-interest warning was detected from available fields."
+          ]
+        },
+        {
+          "name": "Risk/setup (short)",
+          "status": "PASS",
+          "score": 10,
+          "max_score": 10,
+          "evidence": [
+            "SHORT entry 145.53; stop 164.65; risk/share 19.12.",
+            "Size 0.261 share(s); notional $37.98; planned risk $4.99.",
+            "Target 1 107.29; Target 2 88.17; Target 3 69.06; reward/risk 2.0:1."
+          ]
+        }
+      ],
+      "trade_plan": null,
+      "thesis": [
+        "Neither direction cleared enough independent confirmation to justify a new position."
+      ],
+      "bear_case": [
+        "The model prefers patience when the directional scores are too close, a hard gate fails, or risk/reward cannot be established cleanly.",
+        "Long blockers: Technical (long), Risk/setup (long).",
+        "Short blockers: Fundamentals (short), Valuation (short)."
+      ],
+      "invalidation": [
+        "Exit when price reaches the model stop or the directional thesis is structurally invalidated.",
+        "Re-score after earnings, material guidance, a major filing, or a high-impact headline.",
+        "Do not average down after the invalidation level is breached."
+      ],
+      "facts": {
+        "close": 150.57000732421875,
+        "atr14": 11.329175759667308,
+        "rsi14": 39.30553044718093,
+        "sma20": 158.9885509490967,
+        "sma50": 196.12320419311524,
+        "sma200": 201.4581953048706,
+        "prior_high20": 206.4600146216382,
+        "prior_low20": 124.30133382822393,
+        "low10": 124.30133382822393,
+        "volume_ratio": 0.6872492030300059,
+        "rs63": -0.2976428529747308,
+        "latest_high": 152.3300018310547,
+        "latest_low": 146.10000610351562,
+        "sma50_slope20": -24.675336761474597,
+        "company_name": "NVIDIA Corporation",
+        "sector": "Technology",
+        "industry": "Semiconductors",
+        "market_cap": 3635813810176,
+        "revenue_growth": 1.032,
+        "earnings_growth": 1.077,
+        "profit_margin": 0.62535,
+        "free_cash_flow": 99241377792,
+        "total_cash": 97731002368,
+        "total_debt": 38148001792,
+        "trailing_pe": 16.172932,
+        "forward_pe": 9.067598,
+        "peg_ratio": 0.17,
+        "earnings_date": "2027-02-24T00:00:00",
+        "currency": "USD",
+        "website": "https://www.nvidia.com",
+        "business_summary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
+        "short_percent_of_float": 0.013200001,
+        "short_ratio": 1.58,
+        "shares_short": 305326286,
+        "shares_short_prior_month": 301622687,
+        "float_shares": 23138626220,
+        "shares_outstanding": 24147000000,
+        "52_week_change": -0.17264694,
+        "beta": 2.247,
+        "average_volume": 191940906,
+        "short_risk_flags": [],
+        "long_hard_pass": false,
+        "short_hard_pass": true,
+        "long_qualified": false,
+        "short_qualified": false,
+        "max_score": 100
+      },
+      "news": [
+        {
+          "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T21:18:08Z",
+          "link": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
+          "summary": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee."
+        },
+        {
+          "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T20:53:44Z",
+          "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
+          "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it."
+        },
+        {
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T20:11:23Z",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+          "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 – What we learned from Jensen's three-hour Senate hearing1:39 – Sozzi: \"This is not Nvidia six months ago\"3:32 – Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 – The security clearance Jensen didn't disclose6:01 – Not reading the room: the GTC \"sorry I was gone\" joke8:07 – Worse than Boeing and Zuckerberg? Why Congress isn't letting go10:00 – Government stake, breakup talk and the board getting called in11:22 – AMD up 6% and the \"Jensen discount\" on tech12:16 – Soundbite: Jensen on why Nvidia has no heir apparent14:34 – Soundbite: the Alice Wong and MegaSpeed timeline16:26 – Is Jensen still the right CEO?18:02 – What's next: Lutnick, Bessent, Rubio and the board20:38 – Tech decouples: Nasdaq up, Nvidia down, Amazon's chip edge21:53 – Can the AI trade survive without Nvidia's financing?24:29 – Soundbite: Sen. Kennedy's \"Do you think Elvis is still alive?\"26:02 – The genocide question and vague answers on Chinese officials27:18 – \"How can we trust you?\" and the Kimberly Powell problem31:04 – Trump weighs in on Truth Social; sign-off"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T19:19:00Z",
+          "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
+          "summary": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday."
+        },
+        {
+          "title": "Why Jensen Huang's 2 main defenses don't really add up",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T19:24:32Z",
+          "link": "https://finance.yahoo.com/video/why-jensen-huangs-2-main-defenses-dont-really-add-up-192432991.html",
+          "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nYahoo Finance Breaking Business News Reporter Jake Conley outlines two key disconnects he noticed in Huang's testimony."
+        },
+        {
+          "title": "Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T19:03:30Z",
+          "link": "https://finance.yahoo.com/video/senate-committee-votes-to-subpoena-commerce-sec-howard-lutnick-if-he-skips-hearing-190330597.html",
+          "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance. Additionally, the committee voted to authorize a subpoena of US Secretary of Commerce Howard Lutnick if he does not appear for his scheduled hearing on Dec. 17."
+        },
+        {
+          "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T18:51:11Z",
+          "link": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html",
+          "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways.\n\nThe panel includes Yahoo Finance Executive Editor Brian Sozzi, \"The 8:30\" Hosts Julie Hyman, Pras Subramanian, and Jake Conley, and Senior Business Reporter Brooke DiPalma."
+        },
+        {
+          "title": "Jensen Huang offers new details on his contacts with the Trump administration during a blistering day of hearings",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T18:32:18Z",
+          "link": "https://finance.yahoo.com/economy/policy/article/jensen-huang-offers-new-details-on-his-contacts-with-the-trump-administration-during-a-blistering-day-of-hearings-183218448.html",
+          "summary": "Jensen Huang acknowledged two calls with President Trump during a day of questioning that revealed an array of new details on how Huang and the Trump administration interacted before and after his brief ouster as CEO."
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang on why the US must win the AI race",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T18:25:01Z",
+          "link": "https://finance.yahoo.com/video/nvidia-ceo-jensen-huang-on-why-the-us-must-win-the-ai-race-182501781.html",
+          "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday. The above video features an exchange between Senator Kevin Kramer (R - ND) and Huang regarding the AI race against China and why  it's critical to win it,"
+        },
+        {
+          "title": "Nvidia's Jensen Huang vows to be a 'better' CEO and partner to the US",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T18:13:32Z",
+          "link": "https://finance.yahoo.com/video/nvidias-jensen-huang-vows-to-be-a-better-ceo-and-partner-to-the-us-181332230.html",
+          "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday. The above video features Huang committing to Senator Bernie Moreno (R-Oh.) that he will be a better CEO and prioritize the United States' national security going forward."
+        }
+      ],
+      "warnings": [
+        "Research model only; broker quotes, borrow availability, option liquidity, and order rules control actual execution.",
+        "The short engine scores stock-specific weakness but cannot confirm real-time locate/borrow availability through the current data adapter.",
+        "Headline classification is a triage tool; read the primary filing or article before committing capital."
+      ],
+      "directional_view": {
+        "bias": "NO TRADE",
+        "evidence": [
+          "Long score: 65.0/100; short score: 67.0/100.",
+          "Price 150.57 versus SMA20 158.99, SMA50 196.12, SMA200 201.46.",
+          "RSI14 39.3; SMA50 slope -24.68; volume ratio 0.69x.",
+          "Short execution plan: entry 145.53, stop 164.65, targets 107.29/88.17/69.06."
+        ],
+        "bullish_score": 65.0,
+        "bearish_score": 67.0,
+        "bearish_strategy": "Bearish trend",
+        "bearish_trigger": 145.53,
+        "bearish_invalidation": 164.65,
+        "bearish_target_1": 107.29,
+        "bearish_target_2": 88.17,
+        "short_execution_allowed": true,
+        "short_risk_flags": []
+      },
+      "long_score": 65.0,
+      "short_score": 67.0,
+      "recommendation": "NO TRADE",
+      "confidence": "MEDIUM",
+      "selected_direction": "NONE",
+      "long_strategy": "Recovery/reclaim",
+      "short_strategy": "Bearish trend"
+    },
+    {
+      "ticker": "MSFT",
+      "as_of": "2026-12-03T00:00:00-05:00",
+      "status": "WATCH",
+      "score": 65.0,
+      "strategy": "Recovery/reclaim",
+      "price": 467.11,
+      "gates": [
+        {
+          "name": "Portfolio risk",
+          "status": "PASS",
+          "score": 0,
+          "max_score": 0,
+          "evidence": [
+            "Current drawdown: 0.0% of the portfolio.",
+            "Current open risk: $0.00; remaining open-risk capacity: $20.00.",
+            "Effective risk budget for a new trade: $5.00."
+          ]
+        },
+        {
+          "name": "Market regime",
+          "status": "CAUTION",
+          "score": 0,
+          "max_score": 0,
+          "evidence": [
+            "Benchmark close 739.27; SMA50 754.68; SMA200 732.18.",
+            "Twenty-session change in SMA50: -11.77.",
             "Benchmark remains above SMA200, but intermediate confirmation is mixed."
           ]
         },
@@ -1476,15 +1806,364 @@
           "score": 10.0,
           "max_score": 30,
           "evidence": [
-            "Close 6.95; SMA20 6.99; SMA50 8.49; SMA200 10.69.",
-            "RSI14 46.2; ATR14 0.64 (9.3%); volume ratio 0.25x.",
-            "63-day relative strength vs SPY: -29.5%.",
+            "Close 467.11; SMA20 504.79; SMA50 516.89; SMA200 445.29.",
+            "RSI14 31.9; ATR14 15.24 (3.3%); volume ratio 0.71x.",
+            "63-day relative strength vs SPY: -4.1%.",
+            "Selected strategy: Recovery/reclaim.",
+            "Passed: Price remains above SMA200.",
+            "Failed: Price reclaimed SMA20 and SMA50.",
+            "Passed: A recent correction created a genuine reclaim.",
+            "Failed: RSI supports recovery.",
+            "Failed: Relative strength is positive.",
+            "Failed: Volume confirms the reclaim."
+          ]
+        },
+        {
+          "name": "Fundamentals (long)",
+          "status": "PASS",
+          "score": 23.0,
+          "max_score": 25,
+          "evidence": [
+            "Revenue Growth: 18.8%.",
+            "Earnings Growth: 32.3%.",
+            "Profit Margin: 41.2%.",
+            "Free Cash Flow: $2,994,125,056.",
+            "Debt-to-cash ratio: 2.08x."
+          ]
+        },
+        {
+          "name": "News/catalyst (long)",
+          "status": "CAUTION",
+          "score": 12.0,
+          "max_score": 15,
+          "evidence": [
+            "Reviewed 10 headline(s) published in the last seven days.",
+            "Next reported earnings date: 2027-01-27 (39 business day(s)).",
+            "Negative headline against long thesis: Quantum warning sends Bitcoin to $52K"
+          ]
+        },
+        {
+          "name": "Valuation (long)",
+          "status": "PASS",
+          "score": 10,
+          "max_score": 10,
+          "evidence": [
+            "Trailing P/E: 24.4x.",
+            "Forward P/E: 19.3x.",
+            "PEG ratio: 1.54."
+          ]
+        },
+        {
+          "name": "Liquidity/execution",
+          "status": "PASS",
+          "score": 10,
+          "max_score": 10,
+          "evidence": [
+            "20-day average dollar volume: $14,201,197,810."
+          ]
+        },
+        {
+          "name": "Risk/setup (long)",
+          "status": "FAIL",
+          "score": 0,
+          "max_score": 10,
+          "evidence": [
+            "No valid entry and stop plan could be calculated."
+          ]
+        },
+        {
+          "name": "Technical (short)",
+          "status": "FAIL",
+          "score": 20.0,
+          "max_score": 30,
+          "evidence": [
+            "Close 467.11; SMA20 504.79; SMA50 516.89; SMA200 445.29.",
+            "RSI14 31.9; ATR14 15.24 (3.3%); volume ratio 0.71x.",
+            "63-day relative strength vs SPY: -4.1%.",
+            "Selected strategy: Bearish trend.",
+            "Passed: Price < SMA20 < SMA50.",
+            "Failed: SMA50 is below SMA200.",
+            "Failed: SMA50 is falling.",
+            "Passed: RSI is below 50.",
+            "Passed: Latest close weakened.",
+            "Passed: 63-day relative strength trails SPY."
+          ]
+        },
+        {
+          "name": "Fundamentals (short)",
+          "status": "FAIL",
+          "score": 2.0,
+          "max_score": 25,
+          "evidence": [
+            "Revenue Growth: 18.8%.",
+            "Earnings Growth: 32.3%.",
+            "Profit Margin: 41.2%.",
+            "Free Cash Flow: $2,994,125,056.",
+            "Debt-to-cash ratio: 2.08x."
+          ]
+        },
+        {
+          "name": "News/catalyst (short)",
+          "status": "PASS",
+          "score": 15.0,
+          "max_score": 15,
+          "evidence": [
+            "Reviewed 10 headline(s) published in the last seven days.",
+            "Next reported earnings date: 2027-01-27 (39 business day(s)).",
+            "Negative headline: Quantum warning sends Bitcoin to $52K"
+          ]
+        },
+        {
+          "name": "Valuation (short)",
+          "status": "FAIL",
+          "score": 2,
+          "max_score": 10,
+          "evidence": [
+            "Trailing P/E: 24.4x.",
+            "Forward P/E: 19.3x.",
+            "PEG ratio: 1.54."
+          ]
+        },
+        {
+          "name": "Liquidity/execution (short)",
+          "status": "PASS",
+          "score": 5.0,
+          "max_score": 5,
+          "evidence": [
+            "20-day average dollar volume: $14,201,197,810."
+          ]
+        },
+        {
+          "name": "Short squeeze risk",
+          "status": "PASS",
+          "score": 5.0,
+          "max_score": 5,
+          "evidence": [
+            "No major short-interest warning was detected from available fields."
+          ]
+        },
+        {
+          "name": "Risk/setup (short)",
+          "status": "PASS",
+          "score": 10,
+          "max_score": 10,
+          "evidence": [
+            "SHORT entry 464.75; stop 512.41; risk/share 47.66.",
+            "Size 0.104 share(s); notional $48.33; planned risk $4.96.",
+            "Target 1 369.43; Target 2 321.76; Target 3 274.10; reward/risk 2.0:1."
+          ]
+        }
+      ],
+      "trade_plan": null,
+      "thesis": [
+        "Neither direction cleared enough independent confirmation to justify a new position."
+      ],
+      "bear_case": [
+        "The model prefers patience when the directional scores are too close, a hard gate fails, or risk/reward cannot be established cleanly.",
+        "Long blockers: Technical (long), Risk/setup (long).",
+        "Short blockers: Technical (short), Fundamentals (short), Valuation (short)."
+      ],
+      "invalidation": [
+        "Exit when price reaches the model stop or the directional thesis is structurally invalidated.",
+        "Re-score after earnings, material guidance, a major filing, or a high-impact headline.",
+        "Do not average down after the invalidation level is breached."
+      ],
+      "facts": {
+        "close": 467.1099853515625,
+        "atr14": 15.235429636621479,
+        "rsi14": 31.90820805038163,
+        "sma20": 504.79182891845704,
+        "sma50": 516.8890832519531,
+        "sma200": 445.28735778808596,
+        "prior_high20": 558.0719712336797,
+        "prior_low20": 468.07000732421875,
+        "low10": 465.510009765625,
+        "volume_ratio": 0.7103561566389611,
+        "rs63": -0.04107352314714696,
+        "latest_high": 470.2099914550781,
+        "latest_low": 465.510009765625,
+        "sma50_slope20": 2.5390814208984693,
+        "company_name": "Microsoft Corporation",
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "market_cap": 3468849577984,
+        "revenue_growth": 0.188,
+        "earnings_growth": 0.323,
+        "profit_margin": 0.41169998,
+        "free_cash_flow": 2994125056,
+        "total_cash": 64509001728,
+        "total_debt": 133930999808,
+        "trailing_pe": 24.379436,
+        "forward_pe": 19.299067,
+        "peg_ratio": 1.54,
+        "earnings_date": "2027-01-27T00:00:00",
+        "currency": "USD",
+        "website": "https://www.microsoft.com",
+        "business_summary": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM applications. Its Intelligent Cloud segment offers server products and cloud services; cloud and AI consumption-based services, GitHub cloud services, health and life sciences cloud services, as well as virtual desktop offerings, and other cloud services; SQL Server, Windows Server, Visual Studio, System Center, and related client access licenses; and enterprise support services, industry solutions, Microsoft partner network, and learning experience. The company's More Personal Computing segment provides Windows OEM licensing and devices comprising Surface and PC accessories; XBOX hardware, and XBOX first- and third-party content and services; XBOX Game Pass and other subscriptions; XBOX Cloud Gaming, advertising, and other cloud services; and search advertising consisting of Bing, Copilot, Microsoft News, Microsoft Edge, and third-party affiliates. It sells its products through partners and retail networks. The company was founded in 1975 and is headquartered in Redmond, Washington.",
+        "short_percent_of_float": 0.009,
+        "short_ratio": 2.59,
+        "shares_short": 66905913,
+        "shares_short_prior_month": 65674557,
+        "float_shares": 7415426570,
+        "shares_outstanding": 7426194552,
+        "52_week_change": -0.008942664,
+        "beta": 1.045,
+        "average_volume": 24413559,
+        "short_risk_flags": [],
+        "long_hard_pass": false,
+        "short_hard_pass": false,
+        "long_qualified": false,
+        "short_qualified": false,
+        "max_score": 100
+      },
+      "news": [
+        {
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T16:33:17Z",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+          "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\""
+        },
+        {
+          "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-02T22:00:11Z",
+          "link": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
+          "summary": "Snowflake shares popped in after hours trading Wednesday thanks to solid revenue and an expansion of its deal with Microsoft."
+        },
+        {
+          "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
+          "publisher": "TIKR",
+          "published": "2026-12-03T20:35:40Z",
+          "link": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
+          "summary": "Key TakeawaysSnowflake grew product revenue 45% to $1. 68 billion last quarter, signed a multibillion-dollar contract with Microsoft, and raised its full-year product revenue guide to $6."
+        },
+        {
+          "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+          "publisher": "CX Dive",
+          "published": "2026-12-03T20:26:00Z",
+          "link": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/",
+          "summary": "Gabriele Masili will lead the company’s post-sales organization, supporting a shift at Qualtrics to use AI to anticipate customer needs and act on them right away."
+        },
+        {
+          "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
+          "publisher": "Moby",
+          "published": "2026-12-03T19:34:47Z",
+          "link": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
+          "summary": "Bitcoin fell almost $10,000 last night after the NSA to Elon Musk fudded Bitcoin"
+        },
+        {
+          "title": "Quantum warning sends Bitcoin to $52K",
+          "publisher": "CoinDesk",
+          "published": "2026-12-03T18:34:46Z",
+          "link": "http://videos.coindesk.com/previews/MZP1ak46",
+          "summary": "A joint warning from U.S. agencies and major tech companies urging a faster shift to quantum-resistant security sent Bitcoin to an eight-month low, even though the NSA never mentioned crypto. Prominent holders sold and dormant Satoshi-era wallets moved coins, but the quantum risk to bitcoin remains unproven. CoinDesk's Uyen Truong hosts \"CoinDesk Daily.\""
+        },
+        {
+          "title": "Microsoft faces a critical December 9 deadline",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-03T18:02:19Z",
+          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-faces-critical-december-9-180219477.html",
+          "summary": "Microsoft's voluntary exit program aims to realign staffing with AI investment priorities."
+        },
+        {
+          "title": "ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price",
+          "publisher": "Stocktwits",
+          "published": "2026-12-03T17:51:30Z",
+          "link": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS",
+          "summary": "Anthropic plans to open an applied frontier AI lab in India in 2027, expanding its ​engagement with government agencies, ​research institutions, and non-profits in the country."
+        },
+        {
+          "title": "Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-03T17:41:09Z",
+          "link": "https://www.investors.com/news/technology/ai-stocks-amazon-stock-ai-outlook-2027-morgan-stanley/?src=A00220&yptr=yahoo",
+          "summary": "Morgan Stanley expects AI spending growth to accelerate in 2027."
+        },
+        {
+          "title": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T16:57:06Z",
+          "link": "https://247wallst.com/investing/2026/12/03/nebius-surges-10-coreweave-gains-6-after-dylan-patel-says-theyve-struck-gold-iren-rises-3/",
+          "summary": "A leading AI chip analyst just singled out two neoclouds as survivors in a field that ballooned past 200 players. But he also warned that winning contracts means nothing without the power, chips, and cash to deliver them."
+        }
+      ],
+      "warnings": [
+        "Research model only; broker quotes, borrow availability, option liquidity, and order rules control actual execution.",
+        "The short engine scores stock-specific weakness but cannot confirm real-time locate/borrow availability through the current data adapter.",
+        "Headline classification is a triage tool; read the primary filing or article before committing capital."
+      ],
+      "directional_view": {
+        "bias": "NO TRADE",
+        "evidence": [
+          "Long score: 65.0/100; short score: 59.0/100.",
+          "Price 467.11 versus SMA20 504.79, SMA50 516.89, SMA200 445.29.",
+          "RSI14 31.9; SMA50 slope +2.54; volume ratio 0.71x.",
+          "Short execution plan: entry 464.75, stop 512.41, targets 369.43/321.76/274.10."
+        ],
+        "bullish_score": 65.0,
+        "bearish_score": 59.0,
+        "bearish_strategy": "Bearish trend",
+        "bearish_trigger": 464.75,
+        "bearish_invalidation": 512.41,
+        "bearish_target_1": 369.43,
+        "bearish_target_2": 321.76,
+        "short_execution_allowed": true,
+        "short_risk_flags": []
+      },
+      "long_score": 65.0,
+      "short_score": 59.0,
+      "recommendation": "NO TRADE",
+      "confidence": "MEDIUM",
+      "selected_direction": "NONE",
+      "long_strategy": "Recovery/reclaim",
+      "short_strategy": "Bearish trend"
+    },
+    {
+      "ticker": "RDW",
+      "as_of": "2026-12-03T00:00:00-05:00",
+      "status": "WATCH",
+      "score": 65.0,
+      "strategy": "Failed reclaim",
+      "price": 7.34,
+      "gates": [
+        {
+          "name": "Portfolio risk",
+          "status": "PASS",
+          "score": 0,
+          "max_score": 0,
+          "evidence": [
+            "Current drawdown: 0.0% of the portfolio.",
+            "Current open risk: $0.00; remaining open-risk capacity: $20.00.",
+            "Effective risk budget for a new trade: $5.00."
+          ]
+        },
+        {
+          "name": "Market regime",
+          "status": "CAUTION",
+          "score": 0,
+          "max_score": 0,
+          "evidence": [
+            "Benchmark close 739.27; SMA50 754.68; SMA200 732.18.",
+            "Twenty-session change in SMA50: -11.77.",
+            "Benchmark remains above SMA200, but intermediate confirmation is mixed."
+          ]
+        },
+        {
+          "name": "Technical (long)",
+          "status": "FAIL",
+          "score": 13.3,
+          "max_score": 30,
+          "evidence": [
+            "Close 7.34; SMA20 6.98; SMA50 8.41; SMA200 10.68.",
+            "RSI14 49.8; ATR14 0.63 (8.6%); volume ratio 0.76x.",
+            "63-day relative strength vs SPY: -25.1%.",
             "Selected strategy: Trend pullback.",
             "Failed: Price > SMA50 > SMA200.",
             "Failed: SMA50 is rising.",
             "Passed: Price is near SMA20.",
             "Passed: RSI is in the controlled pullback zone.",
-            "Failed: Latest close improved.",
+            "Passed: Latest close improved.",
             "Failed: 63-day relative strength beats SPY."
           ]
         },
@@ -1507,8 +2186,7 @@
           "max_score": 15,
           "evidence": [
             "Reviewed 8 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-24 (60 business day(s)).",
-            "Positive headline: Does Redwire (RDW) Change Its Growth Outlook With New Contract And CTO?"
+            "Next reported earnings date: 2027-02-24 (59 business day(s))."
           ]
         },
         {
@@ -1517,7 +2195,7 @@
           "score": 4,
           "max_score": 10,
           "evidence": [
-            "Forward P/E: -25.2x."
+            "Forward P/E: -26.6x."
           ]
         },
         {
@@ -1526,7 +2204,7 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "20-day average dollar volume: $89,768,884."
+            "20-day average dollar volume: $88,355,833."
           ]
         },
         {
@@ -1535,27 +2213,27 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "LONG entry 7.19; stop 6.67; risk/share 0.52.",
-            "Size 9.569 share(s); notional $68.78; planned risk $5.00.",
-            "Target 1 8.23; Target 2 8.76; Target 3 9.28; reward/risk 2.0:1."
+            "LONG entry 7.59; stop 6.66; risk/share 0.93.",
+            "Size 5.367 share(s); notional $40.74; planned risk $5.00.",
+            "Target 1 9.45; Target 2 10.39; Target 3 11.32; reward/risk 2.0:1."
           ]
         },
         {
           "name": "Technical (short)",
-          "status": "PASS",
-          "score": 30.0,
+          "status": "FAIL",
+          "score": 18.0,
           "max_score": 30,
           "evidence": [
-            "Close 6.95; SMA20 6.99; SMA50 8.49; SMA200 10.69.",
-            "RSI14 46.2; ATR14 0.64 (9.3%); volume ratio 0.25x.",
-            "63-day relative strength vs SPY: -29.5%.",
-            "Selected strategy: Bearish trend.",
-            "Passed: Price < SMA20 < SMA50.",
-            "Passed: SMA50 is below SMA200.",
-            "Passed: SMA50 is falling.",
-            "Passed: RSI is below 50.",
-            "Passed: Latest close weakened.",
-            "Passed: 63-day relative strength trails SPY."
+            "Close 7.34; SMA20 6.98; SMA50 8.41; SMA200 10.68.",
+            "RSI14 49.8; ATR14 0.63 (8.6%); volume ratio 0.76x.",
+            "63-day relative strength vs SPY: -25.1%.",
+            "Selected strategy: Failed reclaim.",
+            "Passed: Price is below SMA200.",
+            "Failed: Price lost SMA20 and SMA50.",
+            "Passed: A recent rally created a failed reclaim.",
+            "Passed: RSI confirms weakness.",
+            "Passed: Relative strength is negative.",
+            "Failed: Volume confirms the failed reclaim."
           ]
         },
         {
@@ -1572,13 +2250,12 @@
         },
         {
           "name": "News/catalyst (short)",
-          "status": "CAUTION",
-          "score": 12.0,
+          "status": "PASS",
+          "score": 15.0,
           "max_score": 15,
           "evidence": [
             "Reviewed 8 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-24 (60 business day(s)).",
-            "Positive headline against short thesis: Does Redwire (RDW) Change Its Growth Outlook With New Contract And CTO?"
+            "Next reported earnings date: 2027-02-24 (59 business day(s))."
           ]
         },
         {
@@ -1587,7 +2264,7 @@
           "score": 4,
           "max_score": 10,
           "evidence": [
-            "Forward P/E: -25.2x."
+            "Forward P/E: -26.6x."
           ]
         },
         {
@@ -1596,7 +2273,7 @@
           "score": 5.0,
           "max_score": 5,
           "evidence": [
-            "20-day average dollar volume: $89,768,884."
+            "20-day average dollar volume: $88,355,833."
           ]
         },
         {
@@ -1614,9 +2291,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "SHORT entry 6.83; stop 7.31; risk/share 0.48.",
-            "Size 10.358 share(s); notional $70.72; planned risk $5.00.",
-            "Target 1 5.86; Target 2 5.38; Target 3 4.90; reward/risk 2.0:1."
+            "SHORT entry 7.04; stop 8.03; risk/share 1.00.",
+            "Size 5.020 share(s); notional $35.33; planned risk $5.00.",
+            "Target 1 5.05; Target 2 4.05; Target 3 3.05; reward/risk 2.0:1."
           ]
         }
       ],
@@ -1627,7 +2304,7 @@
       "bear_case": [
         "The model prefers patience when the directional scores are too close, a hard gate fails, or risk/reward cannot be established cleanly.",
         "Long blockers: Technical (long), Fundamentals (long).",
-        "Short blockers: Fundamentals (short)."
+        "Short blockers: Technical (short), Fundamentals (short)."
       ],
       "invalidation": [
         "Exit when price reaches the model stop or the directional thesis is structurally invalidated.",
@@ -1635,24 +2312,24 @@
         "Do not average down after the invalidation level is breached."
       ],
       "facts": {
-        "close": 6.949999809265137,
-        "atr14": 0.6436171035841859,
-        "rsi14": 46.16747401497361,
-        "sma20": 6.9874999761581424,
-        "sma50": 8.490600004196168,
-        "sma200": 10.688250007629394,
+        "close": 7.340000152587891,
+        "atr14": 0.633508733522825,
+        "rsi14": 49.80695397150973,
+        "sma20": 6.9759999990463255,
+        "sma50": 8.415,
+        "sma200": 10.68370001077652,
         "prior_high20": 8.71500015258789,
         "prior_low20": 5.394999980926514,
         "low10": 5.394999980926514,
-        "volume_ratio": 0.24973222640068007,
-        "rs63": -0.29524139985498954,
-        "latest_high": 7.156000137329102,
-        "latest_low": 6.860000133514404,
-        "sma50_slope20": -1.5685999965667712,
+        "volume_ratio": 0.755906662360981,
+        "rs63": -0.25071786295193066,
+        "latest_high": 7.559100151062012,
+        "latest_low": 7.070000171661377,
+        "sma50_slope20": -1.569000005722046,
         "company_name": "Redwire Corporation",
         "sector": "Industrials",
         "industry": "Aerospace & Defense",
-        "market_cap": 1739024128,
+        "market_cap": 1836609792,
         "revenue_growth": 0.054,
         "earnings_growth": null,
         "profit_margin": -0.52359,
@@ -1660,7 +2337,7 @@
         "total_cash": 488120992,
         "total_debt": 89921000,
         "trailing_pe": null,
-        "forward_pe": -25.18116,
+        "forward_pe": -26.594204,
         "peg_ratio": null,
         "earnings_date": "2027-02-24T00:00:00",
         "currency": "USD",
@@ -1672,9 +2349,9 @@
         "shares_short_prior_month": 48862139,
         "float_shares": 246295941,
         "shares_outstanding": 250219316,
-        "52_week_change": 0.26750445,
+        "52_week_change": 0.1563518,
         "beta": 3.126,
-        "average_volume": 12871658,
+        "average_volume": 12816495,
         "short_risk_flags": [
           "short float 20.8%"
         ],
@@ -1685,6 +2362,20 @@
         "max_score": 100
       },
       "news": [
+        {
+          "title": "Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "published": "2026-12-02T22:50:02Z",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/02/redwire-vs-rocket-lab-which-space-infrastructure-is-a-better-buy-for-2027/",
+          "summary": "Redwire and Rocket Lab take different routes to orbit, one selling the components that keep satellites running and the other building both rockets and spacecraft."
+        },
+        {
+          "title": "Intuitive Machines vs. Redwire: Intuitive Machines Had Higher Revenue in 4 of 8 Quarters",
+          "publisher": "Motley Fool",
+          "published": "2026-12-02T22:20:46Z",
+          "link": "https://www.fool.com/coverage/charts/2026/12/02/intuitive-machines-vs-redwire-intuitive-machines-had-higher-revenue-in-4-of-8-quarters/",
+          "summary": "Intuitive Machines outpaced Redwire on sales in half the quarters, yet Redwire's recent run has changed the picture."
+        },
         {
           "title": "Redwire Just Won a NASA Contract to Power a Moon Base. The Stock Trades Near $7.",
           "publisher": "Motley Fool",
@@ -1740,20 +2431,6 @@
           "published": "2026-11-25T11:13:44Z",
           "link": "https://finance.yahoo.com/markets/stocks/articles/does-redwire-rdw-change-growth-111344439.html",
           "summary": "Redwire (NYSE:RDW) announced a major contract win for its next-generation Extensible Low-Profile Solar Array wings with AscendArc. The agreement covers deployment of Redwire’s solar wings on AscendArc satellites, expanding the contractor’s reach in commercial power hardware. Redwire appointed William Mahoney as Chief Technology Officer for its Defense Tech division to lead technology development in that segment. The contract for Redwire’s Extensible Low-Profile Solar Array wings and the new..."
-        },
-        {
-          "title": "Can Redwire's ELSA Contract Expand Its Satellite Power Business?",
-          "publisher": "Zacks",
-          "published": "2026-11-24T13:52:00Z",
-          "link": "https://finance.yahoo.com/technology/articles/redwires-elsa-contract-expand-satellite-135200140.html",
-          "summary": "RDW's ELSA contract with AscendArc is likely to expand its satellite power business as its modular solar array technology supports scalable manufacturing."
-        },
-        {
-          "title": "NASA Is Handing Out Moon Contracts Again. Intuitive Machines, Firefly, and Redwire All Got Paid. Only 1 Has the Balance Sheet to Keep Winning.",
-          "publisher": "Motley Fool",
-          "published": "2026-11-24T03:47:02Z",
-          "link": "https://www.fool.com/investing/2026/11/23/nasa-is-handing-out-moon-contracts-again-intuitive-machines-firefly-and-redwire-all-got-paid-only-1-has-the-balance-sheet-to-keep-winning/",
-          "summary": "Not all NASA contractors are equally positioned to succeed."
         }
       ],
       "warnings": [
@@ -1764,39 +2441,39 @@
       "directional_view": {
         "bias": "NO TRADE",
         "evidence": [
-          "Long score: 59.0/100; short score: 74.0/100.",
-          "Price 6.95 versus SMA20 6.99, SMA50 8.49, SMA200 10.69.",
-          "RSI14 46.2; SMA50 slope -1.57; volume ratio 0.25x.",
-          "Short execution plan: entry 6.83, stop 7.31, targets 5.86/5.38/4.90.",
+          "Long score: 62.3/100; short score: 65.0/100.",
+          "Price 7.34 versus SMA20 6.98, SMA50 8.41, SMA200 10.68.",
+          "RSI14 49.8; SMA50 slope -1.57; volume ratio 0.76x.",
+          "Short execution plan: entry 7.04, stop 8.03, targets 5.05/4.05/3.05.",
           "Short-specific risks: short float 20.8%"
         ],
-        "bullish_score": 59.0,
-        "bearish_score": 74.0,
-        "bearish_strategy": "Bearish trend",
-        "bearish_trigger": 6.83,
-        "bearish_invalidation": 7.31,
-        "bearish_target_1": 5.86,
-        "bearish_target_2": 5.38,
+        "bullish_score": 62.3,
+        "bearish_score": 65.0,
+        "bearish_strategy": "Failed reclaim",
+        "bearish_trigger": 7.04,
+        "bearish_invalidation": 8.03,
+        "bearish_target_1": 5.05,
+        "bearish_target_2": 4.05,
         "short_execution_allowed": true,
         "short_risk_flags": [
           "short float 20.8%"
         ]
       },
-      "long_score": 59.0,
-      "short_score": 74.0,
+      "long_score": 62.3,
+      "short_score": 65.0,
       "recommendation": "NO TRADE",
       "confidence": "MEDIUM",
       "selected_direction": "NONE",
       "long_strategy": "Trend pullback",
-      "short_strategy": "Bearish trend"
+      "short_strategy": "Failed reclaim"
     },
     {
-      "ticker": "GOOGL",
-      "as_of": "2026-12-02T00:00:00-05:00",
+      "ticker": "JPM",
+      "as_of": "2026-12-03T00:00:00-05:00",
       "status": "WATCH",
-      "score": 68.1,
+      "score": 61.4,
       "strategy": "Bearish trend",
-      "price": 292.59,
+      "price": 320.91,
       "gates": [
         {
           "name": "Portfolio risk",
@@ -1815,706 +2492,8 @@
           "score": 0,
           "max_score": 0,
           "evidence": [
-            "Benchmark close 738.87; SMA50 755.25; SMA200 731.88.",
-            "Twenty-session change in SMA50: -11.15.",
-            "Benchmark remains above SMA200, but intermediate confirmation is mixed."
-          ]
-        },
-        {
-          "name": "Technical (long)",
-          "status": "FAIL",
-          "score": 10.0,
-          "max_score": 30,
-          "evidence": [
-            "Close 292.59; SMA20 285.05; SMA50 313.43; SMA200 335.75.",
-            "RSI14 49.4; ATR14 11.78 (4.0%); volume ratio 0.30x.",
-            "63-day relative strength vs SPY: -10.0%.",
-            "Selected strategy: Trend pullback.",
-            "Failed: Price > SMA50 > SMA200.",
-            "Failed: SMA50 is rising.",
-            "Passed: Price is near SMA20.",
-            "Passed: RSI is in the controlled pullback zone.",
-            "Failed: Latest close improved.",
-            "Failed: 63-day relative strength beats SPY."
-          ]
-        },
-        {
-          "name": "Fundamentals (long)",
-          "status": "CAUTION",
-          "score": 15.0,
-          "max_score": 25,
-          "evidence": [
-            "Revenue Growth: 24.7%.",
-            "Earnings Growth: -25.3%.",
-            "Profit Margin: 50.0%.",
-            "Free Cash Flow: $-1,162,499,968.",
-            "Debt-to-cash ratio: 0.57x."
-          ]
-        },
-        {
-          "name": "News/catalyst (long)",
-          "status": "CAUTION",
-          "score": 12.0,
-          "max_score": 15,
-          "evidence": [
-            "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-03 (45 business day(s)).",
-            "Negative headline against long thesis: Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red"
-          ]
-        },
-        {
-          "name": "Valuation (long)",
-          "status": "PASS",
-          "score": 10,
-          "max_score": 10,
-          "evidence": [
-            "Trailing P/E: 15.2x.",
-            "Forward P/E: 19.0x.",
-            "PEG ratio: 0.52."
-          ]
-        },
-        {
-          "name": "Liquidity/execution",
-          "status": "PASS",
-          "score": 10,
-          "max_score": 10,
-          "evidence": [
-            "20-day average dollar volume: $10,909,066,935."
-          ]
-        },
-        {
-          "name": "Risk/setup (long)",
-          "status": "PASS",
-          "score": 10,
-          "max_score": 10,
-          "evidence": [
-            "LONG entry 300.52; stop 279.16; risk/share 21.37.",
-            "Size 0.234 share(s); notional $70.32; planned risk $5.00.",
-            "Target 1 343.25; Target 2 364.62; Target 3 385.99; reward/risk 2.0:1."
-          ]
-        },
-        {
-          "name": "Technical (short)",
-          "status": "FAIL",
-          "score": 21.1,
-          "max_score": 30,
-          "evidence": [
-            "Close 292.59; SMA20 285.05; SMA50 313.43; SMA200 335.75.",
-            "RSI14 49.4; ATR14 11.78 (4.0%); volume ratio 0.30x.",
-            "63-day relative strength vs SPY: -10.0%.",
-            "Selected strategy: Bearish trend.",
-            "Failed: Price < SMA20 < SMA50.",
-            "Passed: SMA50 is below SMA200.",
-            "Passed: SMA50 is falling.",
-            "Passed: RSI is below 50.",
-            "Passed: Latest close weakened.",
-            "Passed: 63-day relative strength trails SPY."
-          ]
-        },
-        {
-          "name": "Fundamentals (short)",
-          "status": "FAIL",
-          "score": 10.0,
-          "max_score": 25,
-          "evidence": [
-            "Revenue Growth: 24.7%.",
-            "Earnings Growth: -25.3%.",
-            "Profit Margin: 50.0%.",
-            "Free Cash Flow: $-1,162,499,968.",
-            "Debt-to-cash ratio: 0.57x."
-          ]
-        },
-        {
-          "name": "News/catalyst (short)",
-          "status": "PASS",
-          "score": 15.0,
-          "max_score": 15,
-          "evidence": [
-            "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-03 (45 business day(s)).",
-            "Negative headline: Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red"
-          ]
-        },
-        {
-          "name": "Valuation (short)",
-          "status": "FAIL",
-          "score": 2,
-          "max_score": 10,
-          "evidence": [
-            "Trailing P/E: 15.2x.",
-            "Forward P/E: 19.0x.",
-            "PEG ratio: 0.52."
-          ]
-        },
-        {
-          "name": "Liquidity/execution (short)",
-          "status": "PASS",
-          "score": 5.0,
-          "max_score": 5,
-          "evidence": [
-            "20-day average dollar volume: $10,909,066,935."
-          ]
-        },
-        {
-          "name": "Short squeeze risk",
-          "status": "PASS",
-          "score": 5.0,
-          "max_score": 5,
-          "evidence": [
-            "No major short-interest warning was detected from available fields."
-          ]
-        },
-        {
-          "name": "Risk/setup (short)",
-          "status": "PASS",
-          "score": 10,
-          "max_score": 10,
-          "evidence": [
-            "SHORT entry 290.21; stop 319.32; risk/share 29.11.",
-            "Size 0.171 share(s); notional $49.63; planned risk $4.98.",
-            "Target 1 231.98; Target 2 202.87; Target 3 173.75; reward/risk 2.0:1."
-          ]
-        }
-      ],
-      "trade_plan": null,
-      "thesis": [
-        "Neither direction cleared enough independent confirmation to justify a new position."
-      ],
-      "bear_case": [
-        "The model prefers patience when the directional scores are too close, a hard gate fails, or risk/reward cannot be established cleanly.",
-        "Long blockers: Technical (long).",
-        "Short blockers: Technical (short), Fundamentals (short), Valuation (short)."
-      ],
-      "invalidation": [
-        "Exit when price reaches the model stop or the directional thesis is structurally invalidated.",
-        "Re-score after earnings, material guidance, a major filing, or a high-impact headline.",
-        "Do not average down after the invalidation level is breached."
-      ],
-      "facts": {
-        "close": 292.5899963378906,
-        "atr14": 11.780754933206065,
-        "rsi14": 49.447642296075344,
-        "sma20": 285.0490020751953,
-        "sma50": 313.4346002197266,
-        "sma200": 335.7480459594727,
-        "prior_high20": 304.9700012207031,
-        "prior_low20": 262.7300109863281,
-        "low10": 262.7300109863281,
-        "volume_ratio": 0.296542864256578,
-        "rs63": -0.09957065478647087,
-        "latest_high": 299.93499755859375,
-        "latest_low": 290.79998779296875,
-        "sma50_slope20": -22.9249237060547,
-        "company_name": "Alphabet Inc.",
-        "sector": "Communication Services",
-        "industry": "Internet Content & Information",
-        "market_cap": 3596978225152,
-        "revenue_growth": 0.247,
-        "earnings_growth": -0.253,
-        "profit_margin": 0.50031,
-        "free_cash_flow": -1162499968,
-        "total_cash": 265098002432,
-        "total_debt": 150330998784,
-        "trailing_pe": 15.17531,
-        "forward_pe": 18.989834,
-        "peg_ratio": 0.52,
-        "earnings_date": "2027-02-03T00:00:00",
-        "currency": "USD",
-        "website": "https://abc.xyz",
-        "business_summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
-        "short_percent_of_float": 0.0134000005,
-        "short_ratio": 2.06,
-        "shares_short": 78649008,
-        "shares_short_prior_month": 78436901,
-        "float_shares": 10951986960,
-        "shares_outstanding": 5888000000,
-        "52_week_change": -0.061477304,
-        "beta": 1.226,
-        "average_volume": 33342138,
-        "short_risk_flags": [],
-        "long_hard_pass": false,
-        "short_hard_pass": false,
-        "long_qualified": false,
-        "short_qualified": false,
-        "max_score": 100
-      },
-      "news": [
-        {
-          "title": "How Google went from an AI slump to number two",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T12:00:00Z",
-          "link": "https://finance.yahoo.com/video/google-went-ai-slump-number-120000112.html",
-          "summary": "Two months ago, Google looked stuck in AI. Then it shipped four Gemini 4 models, and on Nov. 29 developers on OpenRouter spent more on Google's models than Anthropic's. Host Ejaaz Ahamadeen breaks down Sergey Brin's return, Google's own TPU chips, why it rents compute to its rivals, and why he now ranks it number two."
-        },
-        {
-          "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T16:30:00Z",
-          "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA)."
-        },
-        {
-          "title": "Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red",
-          "publisher": "Motley Fool",
-          "published": "2026-12-02T16:26:49Z",
-          "link": "https://www.fool.com/investing/2026/12/02/warning-ai-spending-push-alphabet-free-cash-flow-into-the-red/",
-          "summary": "The internet giant's AI building spree runs counter to its capital-light operating history."
-        },
-        {
-          "title": "How much Alphabet stock does Google founder Sergey Brin actually own?",
-          "publisher": "TheStreet",
-          "published": "2026-12-02T16:19:00Z",
-          "link": "https://www.thestreet.com/personalities/how-much-alphabet-stock-does-google-founder-sergey-brin-actually-own",
-          "summary": "Sergey Brin’s status as a co-founder of Alphabet has made him one of the world’s wealthiest individuals. Here’s how much Alphabet stock he owns and how he accumulated it"
-        },
-        {
-          "title": "Apple Wins Crucial Round in Long-Running Legal Battle",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-02T16:01:09Z",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-wins-crucial-round-long-160109042.html",
-          "summary": "A costly legal headache is moving in Apple's favor."
-        },
-        {
-          "title": "TD hires new chief AI officer from Google",
-          "publisher": "Financial Post",
-          "published": "2026-12-02T15:58:48Z",
-          "link": "https://financialpost.com/finance/banking/td-hires-new-chief-ai-officer-from-google/",
-          "summary": "Jason Cowles leads Google’s North American AI Transformation and Consulting division, focusing on turning emerging tech into practical change"
-        },
-        {
-          "title": "Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein’s Rasgon: “At Least Broadcom Is Cheap”",
-          "publisher": "TIKR",
-          "published": "2026-12-02T15:50:31Z",
-          "link": "https://www.tikr.com/blog/broadcom-soars-14-in-a-week-as-morgan-stanley-picks-it-over-nvidia-bernsteins-rasgon-at-least-broadcom-is-cheap?ref=yahoofinance&tlnk=yf-261202-475565f7",
-          "summary": "Key TakeawaysBroadcom stock rose 14% in a week after Morgan Stanley picked it over Nvidia as its top chip stock. An analyst says Broadcom’s Google work runs through 2031, answering a report that Google cut its 2027 orders."
-        },
-        {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:48:19Z",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year."
-        },
-        {
-          "title": "Alphabet Has 95% of Its Investment Portfolio in 1 Incredible AI Stock",
-          "publisher": "Motley Fool",
-          "published": "2026-12-02T15:42:02Z",
-          "link": "https://www.fool.com/investing/2026/12/02/alphabet-has-95-of-its-investment-portfolio-in-1-incredible-ai-stock/",
-          "summary": "Alphabet is known to make sizable investments in start-ups, and two of those investments just panned out."
-        },
-        {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:30:56Z",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-          "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove."
-        }
-      ],
-      "warnings": [
-        "Research model only; broker quotes, borrow availability, option liquidity, and order rules control actual execution.",
-        "The short engine scores stock-specific weakness but cannot confirm real-time locate/borrow availability through the current data adapter.",
-        "Headline classification is a triage tool; read the primary filing or article before committing capital."
-      ],
-      "directional_view": {
-        "bias": "NO TRADE",
-        "evidence": [
-          "Long score: 67.0/100; short score: 68.1/100.",
-          "Price 292.59 versus SMA20 285.05, SMA50 313.43, SMA200 335.75.",
-          "RSI14 49.4; SMA50 slope -22.92; volume ratio 0.30x.",
-          "Short execution plan: entry 290.21, stop 319.32, targets 231.98/202.87/173.75."
-        ],
-        "bullish_score": 67.0,
-        "bearish_score": 68.1,
-        "bearish_strategy": "Bearish trend",
-        "bearish_trigger": 290.21,
-        "bearish_invalidation": 319.32,
-        "bearish_target_1": 231.98,
-        "bearish_target_2": 202.87,
-        "short_execution_allowed": true,
-        "short_risk_flags": []
-      },
-      "long_score": 67.0,
-      "short_score": 68.1,
-      "recommendation": "NO TRADE",
-      "confidence": "MEDIUM",
-      "selected_direction": "NONE",
-      "long_strategy": "Trend pullback",
-      "short_strategy": "Bearish trend"
-    },
-    {
-      "ticker": "MSFT",
-      "as_of": "2026-12-02T00:00:00-05:00",
-      "status": "WATCH",
-      "score": 68.0,
-      "strategy": "Recovery/reclaim",
-      "price": 472.35,
-      "gates": [
-        {
-          "name": "Portfolio risk",
-          "status": "PASS",
-          "score": 0,
-          "max_score": 0,
-          "evidence": [
-            "Current drawdown: 0.0% of the portfolio.",
-            "Current open risk: $0.00; remaining open-risk capacity: $20.00.",
-            "Effective risk budget for a new trade: $5.00."
-          ]
-        },
-        {
-          "name": "Market regime",
-          "status": "CAUTION",
-          "score": 0,
-          "max_score": 0,
-          "evidence": [
-            "Benchmark close 738.87; SMA50 755.25; SMA200 731.88.",
-            "Twenty-session change in SMA50: -11.15.",
-            "Benchmark remains above SMA200, but intermediate confirmation is mixed."
-          ]
-        },
-        {
-          "name": "Technical (long)",
-          "status": "FAIL",
-          "score": 10.0,
-          "max_score": 30,
-          "evidence": [
-            "Close 472.35; SMA20 508.96; SMA50 517.46; SMA200 444.91.",
-            "RSI14 33.3; ATR14 15.41 (3.3%); volume ratio 0.25x.",
-            "63-day relative strength vs SPY: -1.5%.",
-            "Selected strategy: Recovery/reclaim.",
-            "Passed: Price remains above SMA200.",
-            "Failed: Price reclaimed SMA20 and SMA50.",
-            "Passed: A recent correction created a genuine reclaim.",
-            "Failed: RSI supports recovery.",
-            "Failed: Relative strength is positive.",
-            "Failed: Volume confirms the reclaim."
-          ]
-        },
-        {
-          "name": "Fundamentals (long)",
-          "status": "PASS",
-          "score": 23.0,
-          "max_score": 25,
-          "evidence": [
-            "Revenue Growth: 18.8%.",
-            "Earnings Growth: 32.3%.",
-            "Profit Margin: 41.2%.",
-            "Free Cash Flow: $2,994,125,056.",
-            "Debt-to-cash ratio: 2.08x."
-          ]
-        },
-        {
-          "name": "News/catalyst (long)",
-          "status": "PASS",
-          "score": 15.0,
-          "max_score": 15,
-          "evidence": [
-            "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-01-27 (40 business day(s))."
-          ]
-        },
-        {
-          "name": "Valuation (long)",
-          "status": "PASS",
-          "score": 10,
-          "max_score": 10,
-          "evidence": [
-            "Trailing P/E: 24.7x.",
-            "Forward P/E: 19.5x.",
-            "PEG ratio: 1.54."
-          ]
-        },
-        {
-          "name": "Liquidity/execution",
-          "status": "PASS",
-          "score": 10,
-          "max_score": 10,
-          "evidence": [
-            "20-day average dollar volume: $14,766,454,747."
-          ]
-        },
-        {
-          "name": "Risk/setup (long)",
-          "status": "FAIL",
-          "score": 0,
-          "max_score": 10,
-          "evidence": [
-            "No valid entry and stop plan could be calculated."
-          ]
-        },
-        {
-          "name": "Technical (short)",
-          "status": "FAIL",
-          "score": 20.0,
-          "max_score": 30,
-          "evidence": [
-            "Close 472.35; SMA20 508.96; SMA50 517.46; SMA200 444.91.",
-            "RSI14 33.3; ATR14 15.41 (3.3%); volume ratio 0.25x.",
-            "63-day relative strength vs SPY: -1.5%.",
-            "Selected strategy: Bearish trend.",
-            "Passed: Price < SMA20 < SMA50.",
-            "Failed: SMA50 is below SMA200.",
-            "Failed: SMA50 is falling.",
-            "Passed: RSI is below 50.",
-            "Passed: Latest close weakened.",
-            "Passed: 63-day relative strength trails SPY."
-          ]
-        },
-        {
-          "name": "Fundamentals (short)",
-          "status": "FAIL",
-          "score": 2.0,
-          "max_score": 25,
-          "evidence": [
-            "Revenue Growth: 18.8%.",
-            "Earnings Growth: 32.3%.",
-            "Profit Margin: 41.2%.",
-            "Free Cash Flow: $2,994,125,056.",
-            "Debt-to-cash ratio: 2.08x."
-          ]
-        },
-        {
-          "name": "News/catalyst (short)",
-          "status": "PASS",
-          "score": 15.0,
-          "max_score": 15,
-          "evidence": [
-            "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-01-27 (40 business day(s))."
-          ]
-        },
-        {
-          "name": "Valuation (short)",
-          "status": "FAIL",
-          "score": 2,
-          "max_score": 10,
-          "evidence": [
-            "Trailing P/E: 24.7x.",
-            "Forward P/E: 19.5x.",
-            "PEG ratio: 1.54."
-          ]
-        },
-        {
-          "name": "Liquidity/execution (short)",
-          "status": "PASS",
-          "score": 5.0,
-          "max_score": 5,
-          "evidence": [
-            "20-day average dollar volume: $14,766,454,747."
-          ]
-        },
-        {
-          "name": "Short squeeze risk",
-          "status": "PASS",
-          "score": 5.0,
-          "max_score": 5,
-          "evidence": [
-            "No major short-interest warning was detected from available fields."
-          ]
-        },
-        {
-          "name": "Risk/setup (short)",
-          "status": "PASS",
-          "score": 10,
-          "max_score": 10,
-          "evidence": [
-            "SHORT entry 467.29; stop 516.67; risk/share 49.38.",
-            "Size 0.101 share(s); notional $47.20; planned risk $4.99.",
-            "Target 1 368.54; Target 2 319.17; Target 3 269.79; reward/risk 2.0:1."
-          ]
-        }
-      ],
-      "trade_plan": null,
-      "thesis": [
-        "Neither direction cleared enough independent confirmation to justify a new position."
-      ],
-      "bear_case": [
-        "The model prefers patience when the directional scores are too close, a hard gate fails, or risk/reward cannot be established cleanly.",
-        "Long blockers: Technical (long), Risk/setup (long).",
-        "Short blockers: Technical (short), Fundamentals (short), Valuation (short)."
-      ],
-      "invalidation": [
-        "Exit when price reaches the model stop or the directional thesis is structurally invalidated.",
-        "Re-score after earnings, material guidance, a major filing, or a high-impact headline.",
-        "Do not average down after the invalidation level is breached."
-      ],
-      "facts": {
-        "close": 472.3500061035156,
-        "atr14": 15.413566913469486,
-        "rsi14": 33.3470114360548,
-        "sma20": 508.96324920654297,
-        "sma50": 517.455580444336,
-        "sma200": 444.9124342346191,
-        "prior_high20": 558.0719712336797,
-        "prior_low20": 471.9599914550781,
-        "low10": 468.06500244140625,
-        "volume_ratio": 0.2515217784799756,
-        "rs63": -0.015455702565581042,
-        "latest_high": 476.17999267578125,
-        "latest_low": 468.06500244140625,
-        "sma50_slope20": 4.384907226562518,
-        "company_name": "Microsoft Corporation",
-        "sector": "Technology",
-        "industry": "Software - Infrastructure",
-        "market_cap": 3507763019776,
-        "revenue_growth": 0.188,
-        "earnings_growth": 0.323,
-        "profit_margin": 0.41169998,
-        "free_cash_flow": 2994125056,
-        "total_cash": 64509001728,
-        "total_debt": 133930999808,
-        "trailing_pe": 24.652924,
-        "forward_pe": 19.515562,
-        "peg_ratio": 1.54,
-        "earnings_date": "2027-01-27T00:00:00",
-        "currency": "USD",
-        "website": "https://www.microsoft.com",
-        "business_summary": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM applications. Its Intelligent Cloud segment offers server products and cloud services; cloud and AI consumption-based services, GitHub cloud services, health and life sciences cloud services, as well as virtual desktop offerings, and other cloud services; SQL Server, Windows Server, Visual Studio, System Center, and related client access licenses; and enterprise support services, industry solutions, Microsoft partner network, and learning experience. The company's More Personal Computing segment provides Windows OEM licensing and devices comprising Surface and PC accessories; XBOX hardware, and XBOX first- and third-party content and services; XBOX Game Pass and other subscriptions; XBOX Cloud Gaming, advertising, and other cloud services; and search advertising consisting of Bing, Copilot, Microsoft News, Microsoft Edge, and third-party affiliates. It sells its products through partners and retail networks. The company was founded in 1975 and is headquartered in Redmond, Washington.",
-        "short_percent_of_float": 0.009,
-        "short_ratio": 2.59,
-        "shares_short": 66905913,
-        "shares_short_prior_month": 65674557,
-        "float_shares": 7415426570,
-        "shares_outstanding": 7426194552,
-        "52_week_change": -0.0047516227,
-        "beta": 1.045,
-        "average_volume": 24431829,
-        "short_risk_flags": [],
-        "long_hard_pass": false,
-        "short_hard_pass": false,
-        "long_qualified": false,
-        "short_qualified": false,
-        "max_score": 100
-      },
-      "news": [
-        {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:48:19Z",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year."
-        },
-        {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:30:56Z",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-          "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove."
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T00:43:56Z",
-          "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
-          "summary": "Microsoft CEO Satya Nadella honors Warren Buffett."
-        },
-        {
-          "title": "IREN stock gets a tough reality check from Wall Street",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-02T16:57:42Z",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html",
-          "summary": "The analyst lowered earnings expectations following delays in IREN's Microsoft data center project but maintained a Buy rating."
-        },
-        {
-          "title": "Arista Networks Just Gained 16% in a Week: Take Profits, or Buy More?",
-          "publisher": "TIKR",
-          "published": "2026-12-02T16:05:43Z",
-          "link": "https://www.tikr.com/blog/arista-networks-just-gained-16-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261202-m7g2rq49",
-          "summary": "Key TakeawaysArista Networks shares rose 16. 1% in the past week as AI networking stocks, Broadcom and Credo among them, recovered from a late-November selloff."
-        },
-        {
-          "title": "Microsoft Stock Could Be Undervalued Heading Into 2027",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-02T15:33:27Z",
-          "link": "https://247wallst.com/investing/2026/12/02/microsoft-stock-could-be-undervalued-heading-into-2027/",
-          "summary": "Microsoft cannot build AI capacity fast enough to meet demand, yet the stock has been sliding for a month. Analysts, backlog numbers, and a bold price target point to a gap that the market may be missing."
-        },
-        {
-          "title": "Markel Launches AI Agent to Enhance Marine War Risk Underwriting",
-          "publisher": "Zacks",
-          "published": "2026-12-02T15:32:00Z",
-          "link": "https://finance.yahoo.com/technology/ai/articles/markel-launches-ai-agent-enhance-153200345.html",
-          "summary": "MKL launches an AI agent to streamline marine war risk underwriting as geopolitical uncertainty raises the stakes for shipping through high-risk regions."
-        },
-        {
-          "title": "GitLab Stock Soars 28% After Earnings Crush Its Own Guidance",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-02T15:28:08Z",
-          "link": "https://247wallst.com/investing/2026/12/02/gitlab-stock-soars-28-after-earnings-crush-its-own-guidance/",
-          "summary": "GitLab's shares blew past a 52-week high the moment its numbers landed, yet past post-earnings rallies have a habit of fading. One level on the next close will show whether buyers are really holding on."
-        },
-        {
-          "title": "Could Microsoft Stock Fall To $340 In A Year?",
-          "publisher": "Trefis",
-          "published": "2026-12-02T15:09:58Z",
-          "link": "https://www.trefis.com/stock/msft/articles/630505/could-microsoft-stock-fall-to-340-in-a-year/2026-12-02",
-          "summary": "For questions about this article or underlying research, email help@trefis.com."
-        },
-        {
-          "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge",
-          "publisher": "Barrons.com",
-          "published": "2026-12-02T15:09:00Z",
-          "link": "https://www.barrons.com/articles/marvell-earnings-stock-price-6ec14806?siteid=yhoof2&yptr=yahoo",
-          "summary": "Marvell reports 52% year-over-year revenue growth, but its deal to acquire Lumentum continues to take center stage."
-        }
-      ],
-      "warnings": [
-        "Research model only; broker quotes, borrow availability, option liquidity, and order rules control actual execution.",
-        "The short engine scores stock-specific weakness but cannot confirm real-time locate/borrow availability through the current data adapter.",
-        "Headline classification is a triage tool; read the primary filing or article before committing capital."
-      ],
-      "directional_view": {
-        "bias": "NO TRADE",
-        "evidence": [
-          "Long score: 68.0/100; short score: 59.0/100.",
-          "Price 472.35 versus SMA20 508.96, SMA50 517.46, SMA200 444.91.",
-          "RSI14 33.3; SMA50 slope +4.38; volume ratio 0.25x.",
-          "Short execution plan: entry 467.29, stop 516.67, targets 368.54/319.17/269.79."
-        ],
-        "bullish_score": 68.0,
-        "bearish_score": 59.0,
-        "bearish_strategy": "Bearish trend",
-        "bearish_trigger": 467.29,
-        "bearish_invalidation": 516.67,
-        "bearish_target_1": 368.54,
-        "bearish_target_2": 319.17,
-        "short_execution_allowed": true,
-        "short_risk_flags": []
-      },
-      "long_score": 68.0,
-      "short_score": 59.0,
-      "recommendation": "NO TRADE",
-      "confidence": "MEDIUM",
-      "selected_direction": "NONE",
-      "long_strategy": "Recovery/reclaim",
-      "short_strategy": "Bearish trend"
-    },
-    {
-      "ticker": "NVDA",
-      "as_of": "2026-12-02T00:00:00-05:00",
-      "status": "WATCH",
-      "score": 67.0,
-      "strategy": "Bearish trend",
-      "price": 151.61,
-      "gates": [
-        {
-          "name": "Portfolio risk",
-          "status": "PASS",
-          "score": 0,
-          "max_score": 0,
-          "evidence": [
-            "Current drawdown: 0.0% of the portfolio.",
-            "Current open risk: $0.00; remaining open-risk capacity: $20.00.",
-            "Effective risk budget for a new trade: $5.00."
-          ]
-        },
-        {
-          "name": "Market regime",
-          "status": "CAUTION",
-          "score": 0,
-          "max_score": 0,
-          "evidence": [
-            "Benchmark close 738.87; SMA50 755.25; SMA200 731.88.",
-            "Twenty-session change in SMA50: -11.15.",
+            "Benchmark close 739.27; SMA50 754.68; SMA200 732.18.",
+            "Twenty-session change in SMA50: -11.77.",
             "Benchmark remains above SMA200, but intermediate confirmation is mixed."
           ]
         },
@@ -2524,9 +2503,9 @@
           "score": 5.0,
           "max_score": 30,
           "evidence": [
-            "Close 151.61; SMA20 161.69; SMA50 197.92; SMA200 201.96.",
-            "RSI14 39.7; ATR14 11.76 (7.8%); volume ratio 0.30x.",
-            "63-day relative strength vs SPY: -29.2%.",
+            "Close 320.91; SMA20 328.86; SMA50 332.80; SMA200 323.42.",
+            "RSI14 42.2; ATR14 7.43 (2.3%); volume ratio 0.81x.",
+            "63-day relative strength vs SPY: -6.8%.",
             "Selected strategy: Recovery/reclaim.",
             "Failed: Price remains above SMA200.",
             "Failed: Price reclaimed SMA20 and SMA50.",
@@ -2539,14 +2518,13 @@
         {
           "name": "Fundamentals (long)",
           "status": "PASS",
-          "score": 25.0,
+          "score": 21.0,
           "max_score": 25,
           "evidence": [
-            "Revenue Growth: 103.2%.",
-            "Earnings Growth: 107.7%.",
-            "Profit Margin: 62.5%.",
-            "Free Cash Flow: $99,241,377,792.",
-            "Debt-to-cash ratio: 0.39x."
+            "Revenue Growth: 10.2%.",
+            "Earnings Growth: 9.9%.",
+            "Profit Margin: 34.6%.",
+            "Debt-to-cash ratio: 0.84x."
           ]
         },
         {
@@ -2556,7 +2534,7 @@
           "max_score": 15,
           "evidence": [
             "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-24 (60 business day(s))."
+            "Next reported earnings date: 2027-01-14 (30 business day(s))."
           ]
         },
         {
@@ -2565,9 +2543,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 15.9x.",
-            "Forward P/E: 9.1x.",
-            "PEG ratio: 0.17."
+            "Trailing P/E: 13.5x.",
+            "Forward P/E: 12.5x.",
+            "PEG ratio: 1.59."
           ]
         },
         {
@@ -2576,7 +2554,7 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "20-day average dollar volume: $58,986,859,142."
+            "20-day average dollar volume: $2,303,294,938."
           ]
         },
         {
@@ -2591,15 +2569,15 @@
         {
           "name": "Technical (short)",
           "status": "PASS",
-          "score": 30.0,
+          "score": 24.4,
           "max_score": 30,
           "evidence": [
-            "Close 151.61; SMA20 161.69; SMA50 197.92; SMA200 201.96.",
-            "RSI14 39.7; ATR14 11.76 (7.8%); volume ratio 0.30x.",
-            "63-day relative strength vs SPY: -29.2%.",
+            "Close 320.91; SMA20 328.86; SMA50 332.80; SMA200 323.42.",
+            "RSI14 42.2; ATR14 7.43 (2.3%); volume ratio 0.81x.",
+            "63-day relative strength vs SPY: -6.8%.",
             "Selected strategy: Bearish trend.",
             "Passed: Price < SMA20 < SMA50.",
-            "Passed: SMA50 is below SMA200.",
+            "Failed: SMA50 is below SMA200.",
             "Passed: SMA50 is falling.",
             "Passed: RSI is below 50.",
             "Passed: Latest close weakened.",
@@ -2612,11 +2590,10 @@
           "score": 0.0,
           "max_score": 25,
           "evidence": [
-            "Revenue Growth: 103.2%.",
-            "Earnings Growth: 107.7%.",
-            "Profit Margin: 62.5%.",
-            "Free Cash Flow: $99,241,377,792.",
-            "Debt-to-cash ratio: 0.39x."
+            "Revenue Growth: 10.2%.",
+            "Earnings Growth: 9.9%.",
+            "Profit Margin: 34.6%.",
+            "Debt-to-cash ratio: 0.84x."
           ]
         },
         {
@@ -2626,7 +2603,7 @@
           "max_score": 15,
           "evidence": [
             "Reviewed 10 headline(s) published in the last seven days.",
-            "Next reported earnings date: 2027-02-24 (60 business day(s))."
+            "Next reported earnings date: 2027-01-14 (30 business day(s))."
           ]
         },
         {
@@ -2635,9 +2612,9 @@
           "score": 2,
           "max_score": 10,
           "evidence": [
-            "Trailing P/E: 15.9x.",
-            "Forward P/E: 9.1x.",
-            "PEG ratio: 0.17."
+            "Trailing P/E: 13.5x.",
+            "Forward P/E: 12.5x.",
+            "PEG ratio: 1.59."
           ]
         },
         {
@@ -2646,7 +2623,7 @@
           "score": 5.0,
           "max_score": 5,
           "evidence": [
-            "20-day average dollar volume: $58,986,859,142."
+            "20-day average dollar volume: $2,303,294,938."
           ]
         },
         {
@@ -2664,9 +2641,9 @@
           "score": 10,
           "max_score": 10,
           "evidence": [
-            "SHORT entry 148.63; stop 167.57; risk/share 18.94.",
-            "Size 0.264 share(s); notional $39.24; planned risk $5.00.",
-            "Target 1 110.76; Target 2 91.82; Target 3 72.88; reward/risk 2.0:1."
+            "SHORT entry 316.88; stop 327.13; risk/share 10.25.",
+            "Size 0.487 share(s); notional $154.32; planned risk $4.99.",
+            "Target 1 296.37; Target 2 286.12; Target 3 275.87; reward/risk 2.0:1."
           ]
         }
       ],
@@ -2685,46 +2662,46 @@
         "Do not average down after the invalidation level is breached."
       ],
       "facts": {
-        "close": 151.61000061035156,
-        "atr14": 11.757189537504331,
-        "rsi14": 39.65401036900059,
-        "sma20": 161.69100189208984,
-        "sma50": 197.92360168457031,
-        "sma200": 201.96207191467286,
-        "prior_high20": 209.13999938964844,
-        "prior_low20": 124.5,
-        "low10": 124.5,
-        "volume_ratio": 0.2969922150740518,
-        "rs63": -0.2916893332452931,
-        "latest_high": 153.27000427246094,
-        "latest_low": 149.22000122070312,
-        "sma50_slope20": -23.481475219726548,
-        "company_name": "NVIDIA Corporation",
-        "sector": "Technology",
-        "industry": "Semiconductors",
-        "market_cap": 3661167853568,
-        "revenue_growth": 1.032,
-        "earnings_growth": 1.077,
-        "profit_margin": 0.62535,
-        "free_cash_flow": 99241377792,
-        "total_cash": 97731002368,
-        "total_debt": 38148001792,
-        "trailing_pe": 15.859832,
-        "forward_pe": 9.130831,
-        "peg_ratio": 0.17,
-        "earnings_date": "2027-02-24T00:00:00",
+        "close": 320.9100036621094,
+        "atr14": 7.428019018621592,
+        "rsi14": 42.15361719467631,
+        "sma20": 328.86499786376953,
+        "sma50": 332.7999237060547,
+        "sma200": 323.41795166015623,
+        "prior_high20": 359.79998779296875,
+        "prior_low20": 309.17999267578125,
+        "low10": 309.17999267578125,
+        "volume_ratio": 0.813637299143843,
+        "rs63": -0.06776212707183427,
+        "latest_high": 322.3999938964844,
+        "latest_low": 317.25,
+        "sma50_slope20": -8.840223999023408,
+        "company_name": "JPMorgan Chase & Co.",
+        "sector": "Financial Services",
+        "industry": "Banks - Diversified",
+        "market_cap": 852211662848,
+        "revenue_growth": 0.102,
+        "earnings_growth": 0.099,
+        "profit_margin": 0.34592,
+        "free_cash_flow": null,
+        "total_cash": 1591950966784,
+        "total_debt": 1335691968512,
+        "trailing_pe": 13.46099,
+        "forward_pe": 12.496315,
+        "peg_ratio": 1.59,
+        "earnings_date": "2027-01-14T00:00:00",
         "currency": "USD",
-        "website": "https://www.nvidia.com",
-        "business_summary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
-        "short_percent_of_float": 0.013200001,
-        "short_ratio": 1.58,
-        "shares_short": 305326286,
-        "shares_short_prior_month": 301622687,
-        "float_shares": 23138626220,
-        "shares_outstanding": 24147000000,
-        "52_week_change": -0.12762403,
-        "beta": 2.247,
-        "average_volume": 190794062,
+        "website": "https://www.jpmorganchase.com",
+        "business_summary": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management. The company offers deposit, investment and lending products, and cash management; mortgage origination and servicing activities; residential mortgages and home equity loans; and credit cards, payment solutions, travel services, merchant offers, lifestyle benefits, auto loans, and leases to consumers and small businesses through bank branches, ATMs, and digital and telephone banking. It also provides investment banking, market-making, financing, custody, and securities products and services; corporate strategy and structure advisory, equity and debt market capital-raising, and loan origination and syndication services; cash and derivative instruments, risk management solutions, prime brokerage, clearing, and research; and fund services, liquidity and trading services, and data solutions products for large corporations, financial institutions, merchants, start-ups, small and midsized companies, local governments, municipalities, nonprofits, and commercial real estate clients. In addition, the company offers multi-asset investment management solutions in equities, fixed income, alternatives, and money market funds to institutional clients and retail investors; retirement products and services, estate planning, lending, deposits, and investment management products to high-net-worth clients; and financial transaction processing. JPMorgan Chase & Co. was founded in 1799 and is headquartered in New York, New York.",
+        "short_percent_of_float": 0.009,
+        "short_ratio": 3.37,
+        "shares_short": 23836236,
+        "shares_short_prior_month": 25598896,
+        "float_shares": 2641508223,
+        "shares_outstanding": 2655609509,
+        "52_week_change": 0.028471947,
+        "beta": 1.02,
+        "average_volume": 7491440,
         "short_risk_flags": [],
         "long_hard_pass": false,
         "short_hard_pass": true,
@@ -2734,74 +2711,74 @@
       },
       "news": [
         {
-          "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
           "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T16:30:00Z",
-          "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA)."
+          "published": "2026-12-03T16:33:17Z",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+          "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\""
         },
         {
-          "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T16:06:27Z",
-          "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html",
-          "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market."
+          "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-03T19:08:19Z",
+          "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-hit-cyber-190819677.html",
+          "summary": "JPMorgan Chase (NYSE:JPM) reported a cybersecurity related technical incident that caused transaction delays and service disruptions for some customers. The disruption affected online and mobile banking access, with clients reporting payment errors and delayed account updates during the incident window. The bank said it had contained the issue and restored normal service, while reviewing systems linked to the affected infrastructure. This cybersecurity disruption at JPMorgan Chase sits..."
         },
         {
-          "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T15:53:38Z",
-          "link": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
-          "summary": "Tesla has held talks with Intel about making its AI chips if Terafab, Tesla's joint chipmaking project with SpaceX, falls behind schedule, The Information reported."
+          "title": "Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High",
+          "publisher": "TipRanks",
+          "published": "2026-12-03T18:38:49Z",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-pops-5-183849440.html",
+          "summary": "Shares of AI developer Anthropic (ANT) popped by 4.71% to $117.05 in Thursday’s pre-market session. If the gains hold through the regular session, the stock could set a new all-time high. Anthropic shares hit an all-time intraday high of $115.10 on November 19, the day the company began trading on Nasdaq. Its initial public offering (IPO) price was $83.00 per share. Notably, ANT stock closed at $111.78 on Wednesday, December 2, its highest official closing price to date. Why Anthropic Shares Are"
         },
         {
-          "title": "What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:51:30Z",
-          "link": "https://finance.yahoo.com/video/what-nvidias-jensen-huang-can-learn-from-warren-buffett-about-succession-planning-155130063.html",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi explores the very different approaches that legendary investor and founder of Berkshire Hathaway (BRK-B, BRK-A) Warren Buffett and Nvidia (NVDA) CEO Jensen Huang have taken to succession planning."
+          "title": "Health Care Roundup: Market Talk",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-03T17:32:00Z",
+          "link": "https://www.wsj.com/business/health-care-roundup-market-talk-23fb50d7?siteid=yhoof2&yptr=yahoo",
+          "summary": "Find insight on Sanofi, CSL, BeOne Medicines and more in the latest Market Talks covering Health Care."
         },
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:48:19Z",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year."
+          "title": "JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids",
+          "publisher": "Bloomberg",
+          "published": "2026-12-03T16:41:46Z",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-signals-qualtrics-loan-stay-164146813.html",
+          "summary": "JPMorgan Chase & Co. has paused a bond deal for software firm Qualtrics International Inc., after discussions with investors broke down over the sale price, according to people familiar with the matter."
         },
         {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:30:56Z",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-          "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove."
+          "title": "Michael Burry Is Betting Against Warren Buffett’s Favorite Stocks. It’s No Longer Just the AI Bubble He’s Targeting.",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T16:32:18Z",
+          "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
+          "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing."
         },
         {
-          "title": "White House says Lutnick will appear in a 'rescheduled hearing' after he backed out of testimony next week",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T15:10:27Z",
-          "link": "https://finance.yahoo.com/markets/article/white-house-says-lutnick-will-appear-in-a-rescheduled-hearing-after-he-backed-out-of-testimony-next-week-151027365.html",
-          "summary": "After a day of mixed signals, Commerce Secretary Howard Lutnick will testify before Congress about his role in the Nvidia scandal, though the timing is now uncertain."
+          "title": "Dow Jones Today: What Investors Should Watch After the Opening Bell",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T15:47:28Z",
+          "link": "https://247wallst.com/investing/2026/12/03/dow-jones-today-what-investors-should-watch-after-of-the-opening-bell/",
+          "summary": "The Dow's longest win streak in over a year is slipping, yet one old-school tech name is rising while NVIDIA falls. A record-low layoff count and a looming Fed decision make Friday's jobs report the real test."
         },
         {
-          "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T14:43:28Z",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html",
-          "summary": "Chip stocks are giving back some of a $2 trillion rebound as Nvidia's Capitol Hill hearings continue."
+          "title": "Goldman Acquires NEOS Investments: Can It Gain Ground in Active ETFs?",
+          "publisher": "Zacks",
+          "published": "2026-12-03T15:25:00Z",
+          "link": "https://finance.yahoo.com/markets/options/articles/goldman-acquires-neos-investments-gain-152500520.html",
+          "summary": "GS's NEOS acquisition expands its options-based income ETF lineup, but can the deal drive sustained asset inflows and higher recurring management fees?"
         },
         {
-          "title": "What Jensen Huang knew and didn't know: Takeaways from his 12-hour testimony",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T14:29:17Z",
-          "link": "https://finance.yahoo.com/video/what-jensen-huang-knew-and-didnt-know-takeaways-from-his-12-hour-testimony-142917743.html",
-          "summary": "Nvidia (NVDA) CEO Jensen Huang faced nearly 12 hours of questioning from US lawmakers on Tuesday.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian break down Huang's statement and testimony on topics ranging from his relationship with Alice Huang to whether he had direct knowledge that Nvidia chips were being diverted to China."
+          "title": "You Have $1 Million in Company Stock. Would You Sell It or Keep Betting on Your Employer?",
+          "publisher": "Benzinga",
+          "published": "2026-12-03T15:19:45Z",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/1-million-company-stock-sell-151945076.html",
+          "summary": "Quick Read J.P. Morgan research found that roughly 40% of stocks in the Russell 3000 since 1980 suffered a 70% or greater drop they never recovered from. Selling $1 million of appreciated stock can trigger a federal tax bill north..."
         },
         {
-          "title": "Huang acknowledges AI chips have been diverted to China in congressional hearing",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T13:53:51Z",
-          "link": "https://finance.yahoo.com/markets/article/huang-acknowledges-ai-chips-have-been-diverted-to-china-in-congressional-hearing-135351716.html",
-          "summary": "Huang effectively walked back his long-maintained stance that the US's most advanced chips weren't making their way into China, despite media reports to the contrary."
+          "title": "Is It Worth Investing in JPMorgan Chase & Co. (JPM) Based on Wall Street's Bullish Views?",
+          "publisher": "Zacks",
+          "published": "2026-12-03T13:30:03Z",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-jpmorgan-chase-co-133003287.html",
+          "summary": "The average brokerage recommendation (ABR) for JPMorgan Chase & Co. (JPM) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?"
         }
       ],
       "warnings": [
@@ -2812,23 +2789,23 @@
       "directional_view": {
         "bias": "NO TRADE",
         "evidence": [
-          "Long score: 65.0/100; short score: 67.0/100.",
-          "Price 151.61 versus SMA20 161.69, SMA50 197.92, SMA200 201.96.",
-          "RSI14 39.7; SMA50 slope -23.48; volume ratio 0.30x.",
-          "Short execution plan: entry 148.63, stop 167.57, targets 110.76/91.82/72.88."
+          "Long score: 61.0/100; short score: 61.4/100.",
+          "Price 320.91 versus SMA20 328.86, SMA50 332.80, SMA200 323.42.",
+          "RSI14 42.2; SMA50 slope -8.84; volume ratio 0.81x.",
+          "Short execution plan: entry 316.88, stop 327.13, targets 296.37/286.12/275.87."
         ],
-        "bullish_score": 65.0,
-        "bearish_score": 67.0,
+        "bullish_score": 61.0,
+        "bearish_score": 61.4,
         "bearish_strategy": "Bearish trend",
-        "bearish_trigger": 148.63,
-        "bearish_invalidation": 167.57,
-        "bearish_target_1": 110.76,
-        "bearish_target_2": 91.82,
+        "bearish_trigger": 316.88,
+        "bearish_invalidation": 327.13,
+        "bearish_target_1": 296.37,
+        "bearish_target_2": 286.12,
         "short_execution_allowed": true,
         "short_risk_flags": []
       },
-      "long_score": 65.0,
-      "short_score": 67.0,
+      "long_score": 61.0,
+      "short_score": 61.4,
       "recommendation": "NO TRADE",
       "confidence": "MEDIUM",
       "selected_direction": "NONE",
@@ -2840,141 +2817,135 @@
   "changes_from_previous_close": [
     {
       "ticker": "EOG",
+      "field": "Recommendation",
+      "previous": "STRONG LONG",
+      "current": "NO TRADE"
+    },
+    {
+      "ticker": "EOG",
+      "field": "Confidence",
+      "previous": "HIGH",
+      "current": "MEDIUM"
+    },
+    {
+      "ticker": "EOG",
+      "field": "Long score",
+      "previous": 100.0,
+      "current": 87.8
+    },
+    {
+      "ticker": "EOG",
       "field": "Short score",
-      "previous": 41.0,
-      "current": 37.0
+      "previous": 37.0,
+      "current": 52.0
+    },
+    {
+      "ticker": "EOG",
+      "field": "Score",
+      "previous": 100.0,
+      "current": 87.8
+    },
+    {
+      "ticker": "EOG",
+      "field": "Directional view",
+      "previous": "STRONG LONG",
+      "current": "NO TRADE"
     },
     {
       "ticker": "EOG",
       "field": "Entry",
-      "previous": 152.87,
-      "current": 156.64
+      "previous": 156.64,
+      "current": null
     },
     {
       "ticker": "EOG",
       "field": "Stop",
-      "previous": 148.86,
-      "current": 148.77
+      "previous": 148.77,
+      "current": null
     },
     {
       "ticker": "EOG",
       "field": "Target 1",
-      "previous": 160.87,
-      "current": 172.38
-    },
-    {
-      "ticker": "AMZN",
-      "field": "Long score",
-      "previous": 88.0,
-      "current": 84.7
-    },
-    {
-      "ticker": "AMZN",
-      "field": "Score",
-      "previous": 88.0,
-      "current": 84.7
+      "previous": 172.38,
+      "current": null
     },
     {
       "ticker": "V",
       "field": "Long score",
-      "previous": 94.0,
-      "current": 82.0
-    },
-    {
-      "ticker": "V",
-      "field": "Short score",
-      "previous": 51.0,
-      "current": 40.0
+      "previous": 82.0,
+      "current": 78.7
     },
     {
       "ticker": "V",
       "field": "Score",
-      "previous": 94.0,
-      "current": 82.0
-    },
-    {
-      "ticker": "JPM",
-      "field": "Long score",
-      "previous": 65.0,
-      "current": 79.3
-    },
-    {
-      "ticker": "JPM",
-      "field": "Short score",
-      "previous": 62.0,
-      "current": 58.1
-    },
-    {
-      "ticker": "JPM",
-      "field": "Score",
-      "previous": 65.0,
-      "current": 79.3
-    },
-    {
-      "ticker": "RDW",
-      "field": "Long score",
-      "previous": 44.0,
-      "current": 59.0
-    },
-    {
-      "ticker": "RDW",
-      "field": "Short score",
-      "previous": 70.7,
-      "current": 74.0
-    },
-    {
-      "ticker": "RDW",
-      "field": "Score",
-      "previous": 70.7,
-      "current": 74.0
+      "previous": 82.0,
+      "current": 78.7
     },
     {
       "ticker": "GOOGL",
       "field": "Long score",
-      "previous": 73.3,
-      "current": 67.0
+      "previous": 67.0,
+      "current": 73.3
     },
     {
       "ticker": "GOOGL",
       "field": "Short score",
-      "previous": 61.0,
-      "current": 68.1
+      "previous": 68.1,
+      "current": 65.0
     },
     {
       "ticker": "GOOGL",
       "field": "Score",
-      "previous": 73.3,
-      "current": 68.1
+      "previous": 68.1,
+      "current": 73.3
     },
     {
       "ticker": "MSFT",
       "field": "Long score",
-      "previous": 76.0,
-      "current": 68.0
-    },
-    {
-      "ticker": "MSFT",
-      "field": "Short score",
-      "previous": 55.7,
-      "current": 59.0
+      "previous": 68.0,
+      "current": 65.0
     },
     {
       "ticker": "MSFT",
       "field": "Score",
-      "previous": 76.0,
-      "current": 68.0
+      "previous": 68.0,
+      "current": 65.0
     },
     {
-      "ticker": "NVDA",
+      "ticker": "RDW",
+      "field": "Long score",
+      "previous": 59.0,
+      "current": 62.3
+    },
+    {
+      "ticker": "RDW",
       "field": "Short score",
-      "previous": 63.7,
-      "current": 67.0
+      "previous": 74.0,
+      "current": 65.0
     },
     {
-      "ticker": "NVDA",
+      "ticker": "RDW",
       "field": "Score",
-      "previous": 65.0,
-      "current": 67.0
+      "previous": 74.0,
+      "current": 65.0
+    },
+    {
+      "ticker": "JPM",
+      "field": "Long score",
+      "previous": 79.3,
+      "current": 61.0
+    },
+    {
+      "ticker": "JPM",
+      "field": "Short score",
+      "previous": 58.1,
+      "current": 61.4
+    },
+    {
+      "ticker": "JPM",
+      "field": "Score",
+      "previous": 79.3,
+      "current": 61.4
     }
   ],
   "source_note": "Automated report generated from the community yfinance adapter. Prices may be delayed and headlines are screened by rules; verify primary filings, earnings dates, and the executable Robinhood quote before acting."
